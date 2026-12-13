@@ -1,0 +1,65 @@
+[
+  {
+    "id": 333,
+    "title": "Acts 10–14",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Acts 10:45-48",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 10,
+                "verse": "45-48"
+              }
+            ]
+          },
+          {
+            "title": "Acts 11:1-30",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 11,
+                "verse": "1-30"
+              }
+            ]
+          },
+          {
+            "title": "Acts 12:1-25",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 12,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "Acts 13:1-52",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 13,
+                "verse": "1-52"
+              }
+            ]
+          },
+          {
+            "title": "Acts 14:1-17",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 14,
+                "verse": "1-17"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

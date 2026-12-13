@@ -1,0 +1,75 @@
+[
+  {
+    "id": 24,
+    "title": "Leviticus 8–13",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Leviticus 8:27-36",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 8,
+                "verse": "27-36"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 9:1-24",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 9,
+                "verse": "1-24"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 10:1-20",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 10,
+                "verse": "1-20"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 11:1-47",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 11,
+                "verse": "1-47"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 12:1-8",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 12,
+                "verse": "1-8"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 13:1-19",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 13,
+                "verse": "1-19"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

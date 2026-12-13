@@ -1,304 +1,46 @@
 import { withResponseCache } from "../../src/server/response-cache";
-import { getRequestApiKey } from "../../src/server/api-keys";
-import { providerError } from "../../src/server/provider-errors";
 
-import { ProxyAgent } from "undici";
+type Chunk = { id: string; text: string };
 
-type VocabularyChunk = {
-  id: string;
-  text: string;
-};
-
-type VocabularyItem = {
-  definition: string;
-  term: string;
-};
-
-type VocabularyResult = {
-  id: string;
-  terms: VocabularyItem[];
-};
-
-type VocabularyRequest = {
-  chunks?: VocabularyChunk[];
-};
-
-type GeminiResponsePayload = {
-  error?: {
-    message?: string;
-  };
-  output_text?: string;
-  steps?: {
-    content?: {
-      text?: string;
-      type?: string;
-    }[];
-    type?: string;
-  }[];
-};
-
-const GEMINI_INTERACTIONS_URL =
-  process.env.GEMINI_API_BASE_URL ||
-  "https://generativelanguage.googleapis.com/v1beta/interactions";
-const GEMINI_VOCAB_MODEL =
-  process.env.GEMINI_VOCAB_MODEL || "gemini-3.5-flash";
-const GEMINI_PROXY_URL = normalizeProxyUrl(process.env.DEV_PROXY_URL);
-const MAX_CHUNKS = 80;
-const MAX_CHARACTERS = 45000;
-const GEMINI_PROXY_AGENT = createProxyAgent(GEMINI_PROXY_URL);
-
-type GeminiRequestInit = RequestInit & {
-  dispatcher?: ProxyAgent;
-};
-
-function normalizeProxyUrl(proxyServer?: string) {
-  if (!proxyServer) {
-    return "";
-  }
-
-  let candidate = proxyServer.trim();
-
-  if (!candidate) {
-    return "";
-  }
-
-  if (candidate.includes(";")) {
-    const parts = candidate.split(";").filter(Boolean);
-    const httpsPart = parts.find((part) => part.startsWith("https="));
-    const httpPart = parts.find((part) => part.startsWith("http="));
-
-    candidate = httpsPart || httpPart || parts[0] || "";
-    candidate = candidate.replace(/^(https?|socks)=/, "");
-  }
-
-  if (!candidate) {
-    return "";
-  }
-
-  return /^[a-zA-Z][a-zA-Z0-9+.-]*:\/\//.test(candidate)
-    ? candidate
-    : `http://${candidate}`;
-}
-
-function createProxyAgent(proxyUrl: string) {
-  if (!proxyUrl) {
-    return undefined;
-  }
-
+export const POST = withResponseCache("google-vocabulary", async (request: Request) => {
+  let chunks: Chunk[];
   try {
-    return new ProxyAgent(proxyUrl);
+    const body = await request.json();
+    if (!Array.isArray(body?.chunks) || body.chunks.some((c: Chunk) => !c || typeof c.id !== "string" || typeof c.text !== "string")) throw new Error();
+    chunks = body.chunks;
+    if (new Set(chunks.map(c => c.id)).size !== chunks.length) throw new Error();
   } catch {
-    return undefined;
+    return Response.json({ error: "Invalid vocabulary request." }, { status: 400 });
   }
-}
-
-const isVocabularyChunk = (value: unknown): value is VocabularyChunk => {
-  if (!value || typeof value !== "object") {
-    return false;
-  }
-
-  const chunk = value as VocabularyChunk;
-
-  return typeof chunk.id === "string" && typeof chunk.text === "string";
-};
-
-const readRequestBody = async (request: Request): Promise<VocabularyRequest> => {
+  const terms = chunks.flatMap(chunk => {
+    const words = chunk.text.match(/\b[A-Za-z][A-Za-z'-]{5,}\b/g) ?? [];
+    return [...new Set(words)].slice(0, 8).map((term, index) => ({ id: `${chunk.id}.${index}`, term }));
+  });
+  if (!terms.length) return Response.json({ results: chunks.map(chunk => ({ id: chunk.id, terms: [] })) });
+  const key = process.env.GOOGLE_TRANSLATE_API_KEY?.trim();
+  if (!key) return Response.json({ error: "Google Translate API is not configured on the server." }, { status: 503 });
   try {
-    return (await request.json()) as VocabularyRequest;
+    const url = new URL(process.env.GOOGLE_TRANSLATE_BASE_URL || "https://translation.googleapis.com/language/translate/v2");
+    url.searchParams.set("key", key);
+    const response = await fetch(url, {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ q: terms.map(item => item.term), source: "en", target: process.env.GOOGLE_TRANSLATE_TARGET_LANGUAGE || "zh-CN", format: "text" }),
+      signal: AbortSignal.timeout(90000),
+    });
+    const payload = await response.json().catch(() => null);
+    if (!response.ok) {
+      const message = payload?.error?.message;
+      const rateLimited = response.status === 429 || /user rate limit|rate limit exceeded/i.test(String(message ?? ""));
+      return Response.json({ error: rateLimited
+        ? "Google Translate quota is temporarily rate limited. Wait a minute and retry; if it continues, check the Cloud Translation quota for this project."
+        : `Google Translate request failed (${response.status}).` }, { status: rateLimited ? 429 : response.status });
+    }
+    const translated = payload?.data?.translations;
+    if (!Array.isArray(translated) || translated.length !== terms.length) return Response.json({ error: "Google Translate returned an incomplete response." }, { status: 502 });
+    const byChunk = new Map(chunks.map(chunk => [chunk.id, [] as { term: string; definition: string }[]]));
+    terms.forEach((item, index) => byChunk.get(item.id.slice(0, item.id.lastIndexOf(".")))?.push({ term: item.term, definition: translated[index].translatedText }));
+    return Response.json({ results: chunks.map(chunk => ({ id: chunk.id, terms: byChunk.get(chunk.id) ?? [] })) });
   } catch {
-    return {};
+    return Response.json({ error: "Could not connect to Google Translate." }, { status: 502 });
   }
-};
-
-const readJsonResponse = async <T,>(response: Response): Promise<T | null> => {
-  const text = await response.text();
-
-  if (!text) {
-    return null;
-  }
-
-  try {
-    return JSON.parse(text) as T;
-  } catch {
-    return null;
-  }
-};
-
-const extractResponseText = (payload: GeminiResponsePayload | null) => {
-  if (payload?.output_text) {
-    return payload.output_text;
-  }
-
-  return (
-    payload?.steps
-      ?.flatMap((step) => step.content ?? [])
-      .map((content) => content.text)
-      .filter((text): text is string => Boolean(text))
-      .join("") ?? ""
-  );
-};
-
-const normalizeResults = (
-  parsed: { results?: VocabularyResult[] },
-  chunks: VocabularyChunk[],
-) => {
-  const allowedIds = new Set(chunks.map((chunk) => chunk.id));
-
-  return (parsed.results ?? [])
-    .filter((result) => allowedIds.has(result.id))
-    .map((result) => ({
-      id: result.id,
-      terms: (Array.isArray(result.terms) ? result.terms : [])
-        .filter(
-          (item): item is VocabularyItem =>
-            Boolean(item) &&
-            typeof item.term === "string" &&
-            typeof item.definition === "string",
-        )
-        .map((item) => ({
-          definition: item.definition.trim(),
-          term: item.term.trim(),
-        }))
-        .filter((item) => item.term && item.definition)
-        .slice(0, 8),
-    }));
-};
-
-const getGeminiRequestInit = (
-  apiKey: string,
-  body: unknown,
-): GeminiRequestInit => {
-  const init: GeminiRequestInit = {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      "x-goog-api-key": apiKey,
-    },
-    body: JSON.stringify(body),
-  };
-
-  if (GEMINI_PROXY_AGENT) {
-    init.dispatcher = GEMINI_PROXY_AGENT;
-  }
-
-  return init;
-};
-
-export const POST = withResponseCache("vocabulary", handlePost);
-
-async function handlePost(request: Request) {
-  const apiKey = getRequestApiKey(request);
-
-  if (!apiKey) {
-    return Response.json(
-      { error: "Add your Gemini API key in Settings first." },
-      { status: 503 },
-    );
-  }
-
-  const body = await readRequestBody(request);
-  const chunks = body.chunks?.filter(isVocabularyChunk) ?? [];
-  const characterCount = chunks.reduce((sum, chunk) => sum + chunk.text.length, 0);
-
-  if (!chunks.length) {
-    return Response.json({ results: [] });
-  }
-
-  if (chunks.length > MAX_CHUNKS || characterCount > MAX_CHARACTERS) {
-    return Response.json(
-      { error: "Vocabulary analysis request is too large." },
-      { status: 413 },
-    );
-  }
-
-  const prompt = [
-    "You help Chinese-speaking English Bible readers.",
-    "Identify genuinely difficult English vocabulary, idioms, or figurative phrases in each supplied passage.",
-    "Return concise Simplified Chinese definitions.",
-    "Do not include common words.",
-    "Keep original term casing where useful.",
-    "Input JSON:",
-    JSON.stringify({ chunks }),
-  ].join("\n");
-
-  let geminiResponse: Response;
-
-  try {
-    geminiResponse = await fetch(
-      GEMINI_INTERACTIONS_URL,
-      getGeminiRequestInit(apiKey, {
-        input: prompt,
-        model: GEMINI_VOCAB_MODEL,
-        response_format: {
-          mime_type: "application/json",
-          schema: {
-            properties: {
-              results: {
-                items: {
-                  properties: {
-                    id: { type: "string" },
-                    terms: {
-                      items: {
-                        properties: {
-                          definition: {
-                            description:
-                              "A concise Simplified Chinese meaning for this term in context.",
-                            type: "string",
-                          },
-                          term: {
-                            description:
-                              "The difficult English word or phrase from the passage.",
-                            type: "string",
-                          },
-                        },
-                        required: ["term", "definition"],
-                        type: "object",
-                      },
-                      type: "array",
-                    },
-                  },
-                  required: ["id", "terms"],
-                  type: "object",
-                },
-                type: "array",
-              },
-            },
-            required: ["results"],
-            type: "object",
-          },
-          type: "text",
-        },
-      }),
-    );
-  } catch {
-    return Response.json(
-      {
-        error: "Could not connect to the translation service. Check your connection and try again.",
-      },
-      { status: 502 },
-    );
-  }
-
-  const payload = await readJsonResponse<GeminiResponsePayload>(geminiResponse);
-
-  if (!geminiResponse.ok) {
-    return Response.json(
-      { error: providerError(geminiResponse.status, payload) },
-      { status: geminiResponse.status },
-    );
-  }
-
-  const responseText = extractResponseText(payload);
-
-  try {
-    return Response.json(
-      { results: normalizeResults(JSON.parse(responseText), chunks) },
-      { status: 200 },
-    );
-  } catch {
-    return Response.json(
-      { error: "Gemini returned an invalid vocabulary response." },
-      { status: 502 },
-    );
-  }
-}
+});

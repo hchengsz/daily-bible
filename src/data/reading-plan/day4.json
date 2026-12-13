@@ -1,0 +1,65 @@
+[
+  {
+    "id": 4,
+    "title": "Genesis 16–20",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Genesis 16:3-16",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 16,
+                "verse": "3-16"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 17:1-27",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 17,
+                "verse": "1-27"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 18:1-33",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 18,
+                "verse": "1-33"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 19:1-38",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 19,
+                "verse": "1-38"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 20:1-16",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 20,
+                "verse": "1-16"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

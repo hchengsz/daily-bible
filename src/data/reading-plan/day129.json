@@ -1,0 +1,65 @@
+[
+  {
+    "id": 129,
+    "title": "Proverbs 19–23",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Proverbs 19:4-29",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 19,
+                "verse": "4-29"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 20:1-30",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 20,
+                "verse": "1-30"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 21:1-31",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 21,
+                "verse": "1-31"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 22:1-29",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 22,
+                "verse": "1-29"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 23:1-12",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 23,
+                "verse": "1-12"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

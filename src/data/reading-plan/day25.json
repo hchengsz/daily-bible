@@ -1,0 +1,45 @@
+[
+  {
+    "id": 25,
+    "title": "Leviticus 13–15",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Leviticus 13:20-59",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 13,
+                "verse": "20-59"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 14:1-57",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 14,
+                "verse": "1-57"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 15:1-31",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 15,
+                "verse": "1-31"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

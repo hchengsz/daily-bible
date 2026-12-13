@@ -1,0 +1,55 @@
+[
+  {
+    "id": 307,
+    "title": "Matthew 23–26",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Matthew 23:11-39",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 23,
+                "verse": "11-39"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 24:1-51",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 24,
+                "verse": "1-51"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 25:1-46",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 25,
+                "verse": "1-46"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 26:1-2",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 26,
+                "verse": "1-2"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

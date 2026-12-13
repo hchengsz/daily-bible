@@ -1,0 +1,75 @@
+[
+  {
+    "id": 83,
+    "title": "1 Chronicles 10–15",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "1 Chronicles 10:7-14",
+            "references": [
+              {
+                "book": "1 Chronicles",
+                "chapter": 10,
+                "verse": "7-14"
+              }
+            ]
+          },
+          {
+            "title": "1 Chronicles 11:1-47",
+            "references": [
+              {
+                "book": "1 Chronicles",
+                "chapter": 11,
+                "verse": "1-47"
+              }
+            ]
+          },
+          {
+            "title": "1 Chronicles 12:1-40",
+            "references": [
+              {
+                "book": "1 Chronicles",
+                "chapter": 12,
+                "verse": "1-40"
+              }
+            ]
+          },
+          {
+            "title": "1 Chronicles 13:1-14",
+            "references": [
+              {
+                "book": "1 Chronicles",
+                "chapter": 13,
+                "verse": "1-14"
+              }
+            ]
+          },
+          {
+            "title": "1 Chronicles 14:1-17",
+            "references": [
+              {
+                "book": "1 Chronicles",
+                "chapter": 14,
+                "verse": "1-17"
+              }
+            ]
+          },
+          {
+            "title": "1 Chronicles 15:1-2",
+            "references": [
+              {
+                "book": "1 Chronicles",
+                "chapter": 15,
+                "verse": "1-2"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

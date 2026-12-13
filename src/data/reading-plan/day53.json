@@ -1,0 +1,55 @@
+[
+  {
+    "id": 53,
+    "title": "Judges 6–9",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Judges 6:2-40",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 6,
+                "verse": "2-40"
+              }
+            ]
+          },
+          {
+            "title": "Judges 7:1-25",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 7,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "Judges 8:1-35",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 8,
+                "verse": "1-35"
+              }
+            ]
+          },
+          {
+            "title": "Judges 9:1-29",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 9,
+                "verse": "1-29"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

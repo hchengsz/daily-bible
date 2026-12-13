@@ -1,0 +1,75 @@
+[
+  {
+    "id": 342,
+    "title": "Romans 10–15",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Romans 10:12-21",
+            "references": [
+              {
+                "book": "Romans",
+                "chapter": 10,
+                "verse": "12-21"
+              }
+            ]
+          },
+          {
+            "title": "Romans 11:1-36",
+            "references": [
+              {
+                "book": "Romans",
+                "chapter": 11,
+                "verse": "1-36"
+              }
+            ]
+          },
+          {
+            "title": "Romans 12:1-21",
+            "references": [
+              {
+                "book": "Romans",
+                "chapter": 12,
+                "verse": "1-21"
+              }
+            ]
+          },
+          {
+            "title": "Romans 13:1-14",
+            "references": [
+              {
+                "book": "Romans",
+                "chapter": 13,
+                "verse": "1-14"
+              }
+            ]
+          },
+          {
+            "title": "Romans 14:1-23",
+            "references": [
+              {
+                "book": "Romans",
+                "chapter": 14,
+                "verse": "1-23"
+              }
+            ]
+          },
+          {
+            "title": "Romans 15:1-24",
+            "references": [
+              {
+                "book": "Romans",
+                "chapter": 15,
+                "verse": "1-24"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

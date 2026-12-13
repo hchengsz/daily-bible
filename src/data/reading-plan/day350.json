@@ -1,0 +1,65 @@
+[
+  {
+    "id": 350,
+    "title": "Ephesians 4–2",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Ephesians 4:3-32",
+            "references": [
+              {
+                "book": "Ephesians",
+                "chapter": 4,
+                "verse": "3-32"
+              }
+            ]
+          },
+          {
+            "title": "Ephesians 5:1-33",
+            "references": [
+              {
+                "book": "Ephesians",
+                "chapter": 5,
+                "verse": "1-33"
+              }
+            ]
+          },
+          {
+            "title": "Ephesians 6:1-24",
+            "references": [
+              {
+                "book": "Ephesians",
+                "chapter": 6,
+                "verse": "1-24"
+              }
+            ]
+          },
+          {
+            "title": "Philippians 1:1-30",
+            "references": [
+              {
+                "book": "Philippians",
+                "chapter": 1,
+                "verse": "1-30"
+              }
+            ]
+          },
+          {
+            "title": "Philippians 2:1-11",
+            "references": [
+              {
+                "book": "Philippians",
+                "chapter": 2,
+                "verse": "1-11"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

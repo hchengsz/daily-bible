@@ -1,0 +1,65 @@
+[
+  {
+    "id": 49,
+    "title": "Joshua 12–16",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Joshua 12:14-24",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 12,
+                "verse": "14-24"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 13:1-33",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 13,
+                "verse": "1-33"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 14:1-15",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 14,
+                "verse": "1-15"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 15:1-63",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 15,
+                "verse": "1-63"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 16:1-6",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 16,
+                "verse": "1-6"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

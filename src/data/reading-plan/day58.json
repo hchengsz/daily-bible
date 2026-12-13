@@ -1,0 +1,95 @@
+[
+  {
+    "id": 58,
+    "title": "1 Samuel 3–10",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "1 Samuel 3:20-21",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 3,
+                "verse": "20-21"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 4:1-22",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 4,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 5:1-12",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 5,
+                "verse": "1-12"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 6:1-21",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 6,
+                "verse": "1-21"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 7:1-17",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 7,
+                "verse": "1-17"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 8:1-22",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 8,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 9:1-27",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 9,
+                "verse": "1-27"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 10:1-5",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 10,
+                "verse": "1-5"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

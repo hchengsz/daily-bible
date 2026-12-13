@@ -1,0 +1,55 @@
+[
+  {
+    "id": 331,
+    "title": "Acts 4–7",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Acts 4:26-37",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 4,
+                "verse": "26-37"
+              }
+            ]
+          },
+          {
+            "title": "Acts 5:1-42",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 5,
+                "verse": "1-42"
+              }
+            ]
+          },
+          {
+            "title": "Acts 6:1-15",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 6,
+                "verse": "1-15"
+              }
+            ]
+          },
+          {
+            "title": "Acts 7:1-59",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 7,
+                "verse": "1-59"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

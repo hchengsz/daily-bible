@@ -1,0 +1,75 @@
+[
+  {
+    "id": 64,
+    "title": "2 Samuel 2–7",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "2 Samuel 2:15-32",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 2,
+                "verse": "15-32"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 3:1-39",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 3,
+                "verse": "1-39"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 4:1-12",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 4,
+                "verse": "1-12"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 5:1-25",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 5,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 6:1-23",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 6,
+                "verse": "1-23"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 7:1-11",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 7,
+                "verse": "1-11"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

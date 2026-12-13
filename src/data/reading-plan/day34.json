@@ -1,0 +1,75 @@
+[
+  {
+    "id": 34,
+    "title": "Numbers 16–21",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Numbers 16:30-50",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 16,
+                "verse": "30-50"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 17:1-13",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 17,
+                "verse": "1-13"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 18:1-32",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 18,
+                "verse": "1-32"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 19:1-22",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 19,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 20:1-29",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 20,
+                "verse": "1-29"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 21:1-11",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 21,
+                "verse": "1-11"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

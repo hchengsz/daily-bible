@@ -1,0 +1,55 @@
+[
+  {
+    "id": 329,
+    "title": "John 18–21",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "John 18:7-40",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 18,
+                "verse": "7-40"
+              }
+            ]
+          },
+          {
+            "title": "John 19:1-42",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 19,
+                "verse": "1-42"
+              }
+            ]
+          },
+          {
+            "title": "John 20:1-31",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 20,
+                "verse": "1-31"
+              }
+            ]
+          },
+          {
+            "title": "John 21:1-21",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 21,
+                "verse": "1-21"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

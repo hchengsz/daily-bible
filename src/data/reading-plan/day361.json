@@ -1,0 +1,85 @@
+[
+  {
+    "id": 361,
+    "title": "Jude 1–6",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Jude 1:10-25",
+            "references": [
+              {
+                "book": "Jude",
+                "chapter": 1,
+                "verse": "10-25"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 1:1-20",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 1,
+                "verse": "1-20"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 2:1-29",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 2,
+                "verse": "1-29"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 3:1-22",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 3,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 4:1-11",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 4,
+                "verse": "1-11"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 5:1-14",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 5,
+                "verse": "1-14"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 6:1-16",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 6,
+                "verse": "1-16"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

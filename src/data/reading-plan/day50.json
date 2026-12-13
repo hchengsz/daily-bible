@@ -1,0 +1,75 @@
+[
+  {
+    "id": 50,
+    "title": "Joshua 16–21",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Joshua 16:7-10",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 16,
+                "verse": "7-10"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 17:1-18",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 17,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 18:1-28",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 18,
+                "verse": "1-28"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 19:1-51",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 19,
+                "verse": "1-51"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 20:1-9",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 20,
+                "verse": "1-9"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 21:1-18",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 21,
+                "verse": "1-18"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

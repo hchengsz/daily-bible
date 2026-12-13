@@ -1,0 +1,55 @@
+[
+  {
+    "id": 36,
+    "title": "Numbers 25–28",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Numbers 25:9-18",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 25,
+                "verse": "9-18"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 26:1-65",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 26,
+                "verse": "1-65"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 27:1-23",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 27,
+                "verse": "1-23"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 28:1-30",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 28,
+                "verse": "1-30"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

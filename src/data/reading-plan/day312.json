@@ -1,0 +1,55 @@
+[
+  {
+    "id": 312,
+    "title": "Mark 9–12",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Mark 9:37-50",
+            "references": [
+              {
+                "book": "Mark",
+                "chapter": 9,
+                "verse": "37-50"
+              }
+            ]
+          },
+          {
+            "title": "Mark 10:1-52",
+            "references": [
+              {
+                "book": "Mark",
+                "chapter": 10,
+                "verse": "1-52"
+              }
+            ]
+          },
+          {
+            "title": "Mark 11:1-33",
+            "references": [
+              {
+                "book": "Mark",
+                "chapter": 11,
+                "verse": "1-33"
+              }
+            ]
+          },
+          {
+            "title": "Mark 12:1-29",
+            "references": [
+              {
+                "book": "Mark",
+                "chapter": 12,
+                "verse": "1-29"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "id": 23,
+    "title": "Leviticus 4–8",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Leviticus 4:21-35",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 4,
+                "verse": "21-35"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 5:1-19",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 5,
+                "verse": "1-19"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 6:1-30",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 6,
+                "verse": "1-30"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 7:1-38",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 7,
+                "verse": "1-38"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 8:1-26",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 8,
+                "verse": "1-26"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

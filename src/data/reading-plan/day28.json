@@ -1,0 +1,55 @@
+[
+  {
+    "id": 28,
+    "title": "Leviticus 24–27",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Leviticus 24:10-23",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 24,
+                "verse": "10-23"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 25:1-55",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 25,
+                "verse": "1-55"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 26:1-46",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 26,
+                "verse": "1-46"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 27:1-13",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 27,
+                "verse": "1-13"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

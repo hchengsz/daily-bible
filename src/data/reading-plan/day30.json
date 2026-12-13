@@ -1,0 +1,55 @@
+[
+  {
+    "id": 30,
+    "title": "Numbers 3–6",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Numbers 3:20-51",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 3,
+                "verse": "20-51"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 4:1-49",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 4,
+                "verse": "1-49"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 5:1-31",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 5,
+                "verse": "1-31"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 6:1-16",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 6,
+                "verse": "1-16"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

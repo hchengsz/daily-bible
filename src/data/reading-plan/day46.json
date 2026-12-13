@@ -1,0 +1,65 @@
+[
+  {
+    "id": 46,
+    "title": "Deuteronomy 32–2",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Deuteronomy 32:2-52",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 32,
+                "verse": "2-52"
+              }
+            ]
+          },
+          {
+            "title": "Deuteronomy 33:1-29",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 33,
+                "verse": "1-29"
+              }
+            ]
+          },
+          {
+            "title": "Deuteronomy 34:1-12",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 34,
+                "verse": "1-12"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 1:1-18",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 1,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 2:1-18",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 2,
+                "verse": "1-18"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

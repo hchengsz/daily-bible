@@ -1,0 +1,55 @@
+[
+  {
+    "id": 74,
+    "title": "1 Kings 18–21",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "1 Kings 18:3-46",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 18,
+                "verse": "3-46"
+              }
+            ]
+          },
+          {
+            "title": "1 Kings 19:1-21",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 19,
+                "verse": "1-21"
+              }
+            ]
+          },
+          {
+            "title": "1 Kings 20:1-43",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 20,
+                "verse": "1-43"
+              }
+            ]
+          },
+          {
+            "title": "1 Kings 21:1-20",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 21,
+                "verse": "1-20"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

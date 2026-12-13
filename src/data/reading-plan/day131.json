@@ -1,0 +1,65 @@
+[
+  {
+    "id": 131,
+    "title": "Proverbs 27–31",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Proverbs 27:16-27",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 27,
+                "verse": "16-27"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 28:1-28",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 28,
+                "verse": "1-28"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 29:1-27",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 29,
+                "verse": "1-27"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 30:1-33",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 30,
+                "verse": "1-33"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 31:1-28",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 31,
+                "verse": "1-28"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

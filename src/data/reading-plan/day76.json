@@ -1,0 +1,65 @@
+[
+  {
+    "id": 76,
+    "title": "2 Kings 3–7",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "2 Kings 3:24-27",
+            "references": [
+              {
+                "book": "2 Kings",
+                "chapter": 3,
+                "verse": "24-27"
+              }
+            ]
+          },
+          {
+            "title": "2 Kings 4:1-44",
+            "references": [
+              {
+                "book": "2 Kings",
+                "chapter": 4,
+                "verse": "1-44"
+              }
+            ]
+          },
+          {
+            "title": "2 Kings 5:1-27",
+            "references": [
+              {
+                "book": "2 Kings",
+                "chapter": 5,
+                "verse": "1-27"
+              }
+            ]
+          },
+          {
+            "title": "2 Kings 6:1-33",
+            "references": [
+              {
+                "book": "2 Kings",
+                "chapter": 6,
+                "verse": "1-33"
+              }
+            ]
+          },
+          {
+            "title": "2 Kings 7:1-20",
+            "references": [
+              {
+                "book": "2 Kings",
+                "chapter": 7,
+                "verse": "1-20"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

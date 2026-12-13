@@ -5,11 +5,9 @@ import { HapticTabButton } from "@/components/haptic-tab-button";
 import { IconSymbol } from "@/components/ui/icon-symbol";
 import { useColorScheme } from "@/hooks/use-color-scheme";
 import { Colors } from "@/theme/colors";
-import { useTraditionStore } from "@/src/features/settings/tradition-store";
 
 export default function TabLayout() {
   const colorScheme = useColorScheme();
-  const tradition = useTraditionStore(state => state.tradition);
 
   return (
     <Tabs
@@ -49,8 +47,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="catechism"
         options={{
-          title: tradition === "protestant" ? "Confession" : "Catechism",
-          href: tradition === "exploring" ? null : "/catechism",
+          title: "Catechism",
           tabBarIcon: ({ color }) => (
             <IconSymbol
               size={28}

@@ -1,0 +1,85 @@
+[
+  {
+    "id": 107,
+    "title": "Psalms 16–22",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Psalms 16:10-11",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 16,
+                "verse": "10-11"
+              }
+            ]
+          },
+          {
+            "title": "Psalms 17:1-15",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 17,
+                "verse": "1-15"
+              }
+            ]
+          },
+          {
+            "title": "Psalms 18:1-50",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 18,
+                "verse": "1-50"
+              }
+            ]
+          },
+          {
+            "title": "Psalms 19:1-14",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 19,
+                "verse": "1-14"
+              }
+            ]
+          },
+          {
+            "title": "Psalms 20:1-9",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 20,
+                "verse": "1-9"
+              }
+            ]
+          },
+          {
+            "title": "Psalms 21:1-13",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 21,
+                "verse": "1-13"
+              }
+            ]
+          },
+          {
+            "title": "Psalms 22:1-25",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 22,
+                "verse": "1-25"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "id": 318,
+    "title": "Luke 10–12",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Luke 10:5-42",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 10,
+                "verse": "5-42"
+              }
+            ]
+          },
+          {
+            "title": "Luke 11:1-54",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 11,
+                "verse": "1-54"
+              }
+            ]
+          },
+          {
+            "title": "Luke 12:1-36",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 12,
+                "verse": "1-36"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

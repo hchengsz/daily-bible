@@ -1,0 +1,75 @@
+[
+  {
+    "id": 2,
+    "title": "Genesis 5–10",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Genesis 5:23-32",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 5,
+                "verse": "23-32"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 6:1-22",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 6,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 7:1-24",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 7,
+                "verse": "1-24"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 8:1-22",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 8,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 9:1-29",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 9,
+                "verse": "1-29"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 10:1-21",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 10,
+                "verse": "1-21"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

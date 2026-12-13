@@ -1,0 +1,55 @@
+[
+  {
+    "id": 72,
+    "title": "1 Kings 10–13",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "1 Kings 10:9-29",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 10,
+                "verse": "9-29"
+              }
+            ]
+          },
+          {
+            "title": "1 Kings 11:1-43",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 11,
+                "verse": "1-43"
+              }
+            ]
+          },
+          {
+            "title": "1 Kings 12:1-33",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 12,
+                "verse": "1-33"
+              }
+            ]
+          },
+          {
+            "title": "1 Kings 13:1-31",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 13,
+                "verse": "1-31"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

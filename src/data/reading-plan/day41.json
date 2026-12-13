@@ -1,0 +1,75 @@
+[
+  {
+    "id": 41,
+    "title": "Deuteronomy 7–12",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Deuteronomy 7:9-26",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 7,
+                "verse": "9-26"
+              }
+            ]
+          },
+          {
+            "title": "Deuteronomy 8:1-20",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 8,
+                "verse": "1-20"
+              }
+            ]
+          },
+          {
+            "title": "Deuteronomy 9:1-29",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 9,
+                "verse": "1-29"
+              }
+            ]
+          },
+          {
+            "title": "Deuteronomy 10:1-22",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 10,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "Deuteronomy 11:1-32",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 11,
+                "verse": "1-32"
+              }
+            ]
+          },
+          {
+            "title": "Deuteronomy 12:1-7",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 12,
+                "verse": "1-7"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -7,18 +7,12 @@ export function withResponseCache(name: string, handler: (request: Request) => P
   return async (request: Request): Promise<Response> => {
     // Personal credentials must be validated upstream, never served from the
     // shared cache or retained in its pending-request map.
-    if (request.headers.has("X-Gemini-Api-Key")) {
-      const response = await handler(request);
-      response.headers.set("Cache-Control", "no-store");
-      return response;
-    }
     const origin = process.env.SUPABASE_URL;
     const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
     if (!origin || !key) return handler(request);
     const raw = await request.clone().text();
     if (raw.length > 200000) return Response.json({ error: "Request too large." }, { status: 413 });
-    const model = (name === "ai-translate" ? process.env.GEMINI_TRANSLATE_MODEL : undefined) || process.env.GEMINI_VOCAB_MODEL || "gemini-3.5-flash";
-    const hash = createHash("sha256").update(`v1:${name}:${model}:${raw}`).digest("hex");
+    const hash = createHash("sha256").update(`v2:${name}:${raw}`).digest("hex");
     const bucket = process.env.SUPABASE_STORAGE_BUCKET || "daily-bible-cache";
     const url = `${origin.replace(/\/$/, "")}/storage/v1/object/${encodeURIComponent(bucket)}/${name}/${hash}.json`;
     const headers = { apikey: key, ...(key.startsWith("sb_secret_") ? {} : { Authorization: `Bearer ${key}` }) };

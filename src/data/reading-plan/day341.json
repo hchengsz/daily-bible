@@ -1,0 +1,65 @@
+[
+  {
+    "id": 341,
+    "title": "Romans 6–10",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Romans 6:4-23",
+            "references": [
+              {
+                "book": "Romans",
+                "chapter": 6,
+                "verse": "4-23"
+              }
+            ]
+          },
+          {
+            "title": "Romans 7:1-25",
+            "references": [
+              {
+                "book": "Romans",
+                "chapter": 7,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "Romans 8:1-39",
+            "references": [
+              {
+                "book": "Romans",
+                "chapter": 8,
+                "verse": "1-39"
+              }
+            ]
+          },
+          {
+            "title": "Romans 9:1-33",
+            "references": [
+              {
+                "book": "Romans",
+                "chapter": 9,
+                "verse": "1-33"
+              }
+            ]
+          },
+          {
+            "title": "Romans 10:1-11",
+            "references": [
+              {
+                "book": "Romans",
+                "chapter": 10,
+                "verse": "1-11"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

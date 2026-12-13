@@ -1,0 +1,55 @@
+[
+  {
+    "id": 66,
+    "title": "2 Samuel 13–16",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "2 Samuel 13:3-39",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 13,
+                "verse": "3-39"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 14:1-33",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 14,
+                "verse": "1-33"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 15:1-37",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 15,
+                "verse": "1-37"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 16:1-21",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 16,
+                "verse": "1-21"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,3 +1,168 @@
+import day1 from "./day1.json";
+import day2 from "./day2.json";
+import day3 from "./day3.json";
+import day4 from "./day4.json";
+import day5 from "./day5.json";
+import day6 from "./day6.json";
+import day7 from "./day7.json";
+import day8 from "./day8.json";
+import day9 from "./day9.json";
+import day10 from "./day10.json";
+import day11 from "./day11.json";
+import day12 from "./day12.json";
+import day13 from "./day13.json";
+import day14 from "./day14.json";
+import day15 from "./day15.json";
+import day16 from "./day16.json";
+import day17 from "./day17.json";
+import day18 from "./day18.json";
+import day19 from "./day19.json";
+import day20 from "./day20.json";
+import day21 from "./day21.json";
+import day22 from "./day22.json";
+import day23 from "./day23.json";
+import day24 from "./day24.json";
+import day25 from "./day25.json";
+import day26 from "./day26.json";
+import day27 from "./day27.json";
+import day28 from "./day28.json";
+import day29 from "./day29.json";
+import day30 from "./day30.json";
+import day31 from "./day31.json";
+import day32 from "./day32.json";
+import day33 from "./day33.json";
+import day34 from "./day34.json";
+import day35 from "./day35.json";
+import day36 from "./day36.json";
+import day37 from "./day37.json";
+import day38 from "./day38.json";
+import day39 from "./day39.json";
+import day40 from "./day40.json";
+import day41 from "./day41.json";
+import day42 from "./day42.json";
+import day43 from "./day43.json";
+import day44 from "./day44.json";
+import day45 from "./day45.json";
+import day46 from "./day46.json";
+import day47 from "./day47.json";
+import day48 from "./day48.json";
+import day49 from "./day49.json";
+import day50 from "./day50.json";
+import day51 from "./day51.json";
+import day52 from "./day52.json";
+import day53 from "./day53.json";
+import day54 from "./day54.json";
+import day55 from "./day55.json";
+import day56 from "./day56.json";
+import day57 from "./day57.json";
+import day58 from "./day58.json";
+import day59 from "./day59.json";
+import day60 from "./day60.json";
+import day61 from "./day61.json";
+import day62 from "./day62.json";
+import day63 from "./day63.json";
+import day64 from "./day64.json";
+import day65 from "./day65.json";
+import day66 from "./day66.json";
+import day67 from "./day67.json";
+import day68 from "./day68.json";
+import day69 from "./day69.json";
+import day70 from "./day70.json";
+import day71 from "./day71.json";
+import day72 from "./day72.json";
+import day73 from "./day73.json";
+import day74 from "./day74.json";
+import day75 from "./day75.json";
+import day76 from "./day76.json";
+import day77 from "./day77.json";
+import day78 from "./day78.json";
+import day79 from "./day79.json";
+import day80 from "./day80.json";
+import day81 from "./day81.json";
+import day82 from "./day82.json";
+import day83 from "./day83.json";
+import day84 from "./day84.json";
+import day85 from "./day85.json";
+import day86 from "./day86.json";
+import day87 from "./day87.json";
+import day88 from "./day88.json";
+import day89 from "./day89.json";
+import day90 from "./day90.json";
+import day91 from "./day91.json";
+import day92 from "./day92.json";
+import day93 from "./day93.json";
+import day94 from "./day94.json";
+import day95 from "./day95.json";
+import day96 from "./day96.json";
+import day97 from "./day97.json";
+import day98 from "./day98.json";
+import day99 from "./day99.json";
+import day100 from "./day100.json";
+import day101 from "./day101.json";
+import day102 from "./day102.json";
+import day103 from "./day103.json";
+import day104 from "./day104.json";
+import day105 from "./day105.json";
+import day106 from "./day106.json";
+import day107 from "./day107.json";
+import day108 from "./day108.json";
+import day109 from "./day109.json";
+import day110 from "./day110.json";
+import day111 from "./day111.json";
+import day112 from "./day112.json";
+import day113 from "./day113.json";
+import day114 from "./day114.json";
+import day115 from "./day115.json";
+import day116 from "./day116.json";
+import day117 from "./day117.json";
+import day118 from "./day118.json";
+import day119 from "./day119.json";
+import day120 from "./day120.json";
+import day121 from "./day121.json";
+import day122 from "./day122.json";
+import day123 from "./day123.json";
+import day124 from "./day124.json";
+import day125 from "./day125.json";
+import day126 from "./day126.json";
+import day127 from "./day127.json";
+import day128 from "./day128.json";
+import day129 from "./day129.json";
+import day130 from "./day130.json";
+import day131 from "./day131.json";
+import day132 from "./day132.json";
+import day133 from "./day133.json";
+import day134 from "./day134.json";
+import day135 from "./day135.json";
+import day136 from "./day136.json";
+import day137 from "./day137.json";
+import day138 from "./day138.json";
+import day139 from "./day139.json";
+import day140 from "./day140.json";
+import day141 from "./day141.json";
+import day142 from "./day142.json";
+import day143 from "./day143.json";
+import day144 from "./day144.json";
+import day145 from "./day145.json";
+import day146 from "./day146.json";
+import day147 from "./day147.json";
+import day148 from "./day148.json";
+import day149 from "./day149.json";
+import day150 from "./day150.json";
+import day151 from "./day151.json";
+import day152 from "./day152.json";
+import day153 from "./day153.json";
+import day154 from "./day154.json";
+import day155 from "./day155.json";
+import day156 from "./day156.json";
+import day157 from "./day157.json";
+import day158 from "./day158.json";
+import day159 from "./day159.json";
+import day160 from "./day160.json";
+import day161 from "./day161.json";
+import day162 from "./day162.json";
+import day163 from "./day163.json";
+import day164 from "./day164.json";
+import day165 from "./day165.json";
 import day166 from "./day166.json";
 import day167 from "./day167.json";
 import day168 from "./day168.json";
@@ -118,8 +283,253 @@ import day282 from "./day282.json";
 import day283 from "./day283.json";
 import day284 from "./day284.json";
 import day285 from "./day285.json";
+import day286 from "./day286.json";
+import day287 from "./day287.json";
+import day288 from "./day288.json";
+import day289 from "./day289.json";
+import day290 from "./day290.json";
+import day291 from "./day291.json";
+import day292 from "./day292.json";
+import day293 from "./day293.json";
+import day294 from "./day294.json";
+import day295 from "./day295.json";
+import day296 from "./day296.json";
+import day297 from "./day297.json";
+import day298 from "./day298.json";
+import day299 from "./day299.json";
+import day300 from "./day300.json";
+import day301 from "./day301.json";
+import day302 from "./day302.json";
+import day303 from "./day303.json";
+import day304 from "./day304.json";
+import day305 from "./day305.json";
+import day306 from "./day306.json";
+import day307 from "./day307.json";
+import day308 from "./day308.json";
+import day309 from "./day309.json";
+import day310 from "./day310.json";
+import day311 from "./day311.json";
+import day312 from "./day312.json";
+import day313 from "./day313.json";
+import day314 from "./day314.json";
+import day315 from "./day315.json";
+import day316 from "./day316.json";
+import day317 from "./day317.json";
+import day318 from "./day318.json";
+import day319 from "./day319.json";
+import day320 from "./day320.json";
+import day321 from "./day321.json";
+import day322 from "./day322.json";
+import day323 from "./day323.json";
+import day324 from "./day324.json";
+import day325 from "./day325.json";
+import day326 from "./day326.json";
+import day327 from "./day327.json";
+import day328 from "./day328.json";
+import day329 from "./day329.json";
+import day330 from "./day330.json";
+import day331 from "./day331.json";
+import day332 from "./day332.json";
+import day333 from "./day333.json";
+import day334 from "./day334.json";
+import day335 from "./day335.json";
+import day336 from "./day336.json";
+import day337 from "./day337.json";
+import day338 from "./day338.json";
+import day339 from "./day339.json";
+import day340 from "./day340.json";
+import day341 from "./day341.json";
+import day342 from "./day342.json";
+import day343 from "./day343.json";
+import day344 from "./day344.json";
+import day345 from "./day345.json";
+import day346 from "./day346.json";
+import day347 from "./day347.json";
+import day348 from "./day348.json";
+import day349 from "./day349.json";
+import day350 from "./day350.json";
+import day351 from "./day351.json";
+import day352 from "./day352.json";
+import day353 from "./day353.json";
+import day354 from "./day354.json";
+import day355 from "./day355.json";
+import day356 from "./day356.json";
+import day357 from "./day357.json";
+import day358 from "./day358.json";
+import day359 from "./day359.json";
+import day360 from "./day360.json";
+import day361 from "./day361.json";
+import day362 from "./day362.json";
+import day363 from "./day363.json";
+import day364 from "./day364.json";
+import day365 from "./day365.json";
 
 const readingPlanModules = [
+  day1,
+  day2,
+  day3,
+  day4,
+  day5,
+  day6,
+  day7,
+  day8,
+  day9,
+  day10,
+  day11,
+  day12,
+  day13,
+  day14,
+  day15,
+  day16,
+  day17,
+  day18,
+  day19,
+  day20,
+  day21,
+  day22,
+  day23,
+  day24,
+  day25,
+  day26,
+  day27,
+  day28,
+  day29,
+  day30,
+  day31,
+  day32,
+  day33,
+  day34,
+  day35,
+  day36,
+  day37,
+  day38,
+  day39,
+  day40,
+  day41,
+  day42,
+  day43,
+  day44,
+  day45,
+  day46,
+  day47,
+  day48,
+  day49,
+  day50,
+  day51,
+  day52,
+  day53,
+  day54,
+  day55,
+  day56,
+  day57,
+  day58,
+  day59,
+  day60,
+  day61,
+  day62,
+  day63,
+  day64,
+  day65,
+  day66,
+  day67,
+  day68,
+  day69,
+  day70,
+  day71,
+  day72,
+  day73,
+  day74,
+  day75,
+  day76,
+  day77,
+  day78,
+  day79,
+  day80,
+  day81,
+  day82,
+  day83,
+  day84,
+  day85,
+  day86,
+  day87,
+  day88,
+  day89,
+  day90,
+  day91,
+  day92,
+  day93,
+  day94,
+  day95,
+  day96,
+  day97,
+  day98,
+  day99,
+  day100,
+  day101,
+  day102,
+  day103,
+  day104,
+  day105,
+  day106,
+  day107,
+  day108,
+  day109,
+  day110,
+  day111,
+  day112,
+  day113,
+  day114,
+  day115,
+  day116,
+  day117,
+  day118,
+  day119,
+  day120,
+  day121,
+  day122,
+  day123,
+  day124,
+  day125,
+  day126,
+  day127,
+  day128,
+  day129,
+  day130,
+  day131,
+  day132,
+  day133,
+  day134,
+  day135,
+  day136,
+  day137,
+  day138,
+  day139,
+  day140,
+  day141,
+  day142,
+  day143,
+  day144,
+  day145,
+  day146,
+  day147,
+  day148,
+  day149,
+  day150,
+  day151,
+  day152,
+  day153,
+  day154,
+  day155,
+  day156,
+  day157,
+  day158,
+  day159,
+  day160,
+  day161,
+  day162,
+  day163,
+  day164,
+  day165,
   day166,
   day167,
   day168,
@@ -240,6 +650,86 @@ const readingPlanModules = [
   day283,
   day284,
   day285,
+  day286,
+  day287,
+  day288,
+  day289,
+  day290,
+  day291,
+  day292,
+  day293,
+  day294,
+  day295,
+  day296,
+  day297,
+  day298,
+  day299,
+  day300,
+  day301,
+  day302,
+  day303,
+  day304,
+  day305,
+  day306,
+  day307,
+  day308,
+  day309,
+  day310,
+  day311,
+  day312,
+  day313,
+  day314,
+  day315,
+  day316,
+  day317,
+  day318,
+  day319,
+  day320,
+  day321,
+  day322,
+  day323,
+  day324,
+  day325,
+  day326,
+  day327,
+  day328,
+  day329,
+  day330,
+  day331,
+  day332,
+  day333,
+  day334,
+  day335,
+  day336,
+  day337,
+  day338,
+  day339,
+  day340,
+  day341,
+  day342,
+  day343,
+  day344,
+  day345,
+  day346,
+  day347,
+  day348,
+  day349,
+  day350,
+  day351,
+  day352,
+  day353,
+  day354,
+  day355,
+  day356,
+  day357,
+  day358,
+  day359,
+  day360,
+  day361,
+  day362,
+  day363,
+  day364,
+  day365,
 ] as unknown[];
 
 export const readingPlanDays = readingPlanModules.flatMap((day) =>

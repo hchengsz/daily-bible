@@ -1,0 +1,95 @@
+[
+  {
+    "id": 89,
+    "title": "2 Chronicles 11–18",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "2 Chronicles 11:20-23",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 11,
+                "verse": "20-23"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 12:1-16",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 12,
+                "verse": "1-16"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 13:1-22",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 13,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 14:1-15",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 14,
+                "verse": "1-15"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 15:1-19",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 15,
+                "verse": "1-19"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 16:1-14",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 16,
+                "verse": "1-14"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 17:1-19",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 17,
+                "verse": "1-19"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 18:1-19",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 18,
+                "verse": "1-19"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

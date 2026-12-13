@@ -1,0 +1,105 @@
+[
+  {
+    "id": 324,
+    "title": "John 3–6",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "John 3:26-36",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 3,
+                "verse": "26-36"
+              }
+            ]
+          },
+          {
+            "title": "John 4:2-3",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 4,
+                "verse": "2-3"
+              }
+            ]
+          },
+          {
+            "title": "John 4:5-26",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 4,
+                "verse": "5-26"
+              }
+            ]
+          },
+          {
+            "title": "John 4:28-38",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 4,
+                "verse": "28-38"
+              }
+            ]
+          },
+          {
+            "title": "John 4:40-42",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 4,
+                "verse": "40-42"
+              }
+            ]
+          },
+          {
+            "title": "John 4:44-45",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 4,
+                "verse": "44-45"
+              }
+            ]
+          },
+          {
+            "title": "John 4:47-54",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 4,
+                "verse": "47-54"
+              }
+            ]
+          },
+          {
+            "title": "John 5:1-47",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 5,
+                "verse": "1-47"
+              }
+            ]
+          },
+          {
+            "title": "John 6:1-22",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 6,
+                "verse": "1-22"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "id": 337,
+    "title": "Acts 18–21",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Acts 18:3-28",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 18,
+                "verse": "3-28"
+              }
+            ]
+          },
+          {
+            "title": "Acts 19:1-41",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 19,
+                "verse": "1-41"
+              }
+            ]
+          },
+          {
+            "title": "Acts 20:1-38",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 20,
+                "verse": "1-38"
+              }
+            ]
+          },
+          {
+            "title": "Acts 21:1-23",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 21,
+                "verse": "1-23"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "id": 16,
+    "title": "Exodus 14–19",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Exodus 14:31",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 14,
+                "verse": "31"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 15:1-27",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 15,
+                "verse": "1-27"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 16:1-36",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 16,
+                "verse": "1-36"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 17:1-16",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 17,
+                "verse": "1-16"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 18:1-27",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 18,
+                "verse": "1-27"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 19:1-21",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 19,
+                "verse": "1-21"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

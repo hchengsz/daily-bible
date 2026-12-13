@@ -1,0 +1,165 @@
+[
+  {
+    "id": 301,
+    "title": "Matthew 1–6",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Matthew 1:4-17",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 1,
+                "verse": "4-17"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 1:19-24",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 1,
+                "verse": "19-24"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 2:2-8",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 2,
+                "verse": "2-8"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 2:10-12",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 2,
+                "verse": "10-12"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 2:14-15",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 2,
+                "verse": "14-15"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 2:17-18",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 2,
+                "verse": "17-18"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 2:20-23",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 2,
+                "verse": "20-23"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 3:2-3",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 3,
+                "verse": "2-3"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 3:5-6",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 3,
+                "verse": "5-6"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 3:8-10",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 3,
+                "verse": "8-10"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 3:12",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 3,
+                "verse": "12"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 3:14-17",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 3,
+                "verse": "14-17"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 4:2-25",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 4,
+                "verse": "2-25"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 5:1-48",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 5,
+                "verse": "1-48"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 6:1-6",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 6,
+                "verse": "1-6"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

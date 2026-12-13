@@ -1,0 +1,75 @@
+[
+  {
+    "id": 18,
+    "title": "Exodus 23–28",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Exodus 23:32-33",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 23,
+                "verse": "32-33"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 24:1-18",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 24,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 25:1-40",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 25,
+                "verse": "1-40"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 26:1-37",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 26,
+                "verse": "1-37"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 27:1-21",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 27,
+                "verse": "1-21"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 28:1-10",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 28,
+                "verse": "1-10"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "id": 357,
+    "title": "Hebrews 10–2",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Hebrews 10:38-39",
+            "references": [
+              {
+                "book": "Hebrews",
+                "chapter": 10,
+                "verse": "38-39"
+              }
+            ]
+          },
+          {
+            "title": "Hebrews 11:1-40",
+            "references": [
+              {
+                "book": "Hebrews",
+                "chapter": 11,
+                "verse": "1-40"
+              }
+            ]
+          },
+          {
+            "title": "Hebrews 12:1-29",
+            "references": [
+              {
+                "book": "Hebrews",
+                "chapter": 12,
+                "verse": "1-29"
+              }
+            ]
+          },
+          {
+            "title": "Hebrews 13:1-25",
+            "references": [
+              {
+                "book": "Hebrews",
+                "chapter": 13,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "James 1:1-27",
+            "references": [
+              {
+                "book": "James",
+                "chapter": 1,
+                "verse": "1-27"
+              }
+            ]
+          },
+          {
+            "title": "James 2:1-5",
+            "references": [
+              {
+                "book": "James",
+                "chapter": 2,
+                "verse": "1-5"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

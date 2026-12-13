@@ -1,0 +1,65 @@
+[
+  {
+    "id": 75,
+    "title": "1 Kings 21–3",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "1 Kings 21:21-29",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 21,
+                "verse": "21-29"
+              }
+            ]
+          },
+          {
+            "title": "1 Kings 22:1-53",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 22,
+                "verse": "1-53"
+              }
+            ]
+          },
+          {
+            "title": "2 Kings 1:1-18",
+            "references": [
+              {
+                "book": "2 Kings",
+                "chapter": 1,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "2 Kings 2:1-25",
+            "references": [
+              {
+                "book": "2 Kings",
+                "chapter": 2,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "2 Kings 3:1-23",
+            "references": [
+              {
+                "book": "2 Kings",
+                "chapter": 3,
+                "verse": "1-23"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

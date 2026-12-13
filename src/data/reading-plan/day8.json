@@ -1,0 +1,65 @@
+[
+  {
+    "id": 8,
+    "title": "Genesis 31–35",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Genesis 31:23-55",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 31,
+                "verse": "23-55"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 32:1-32",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 32,
+                "verse": "1-32"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 33:1-20",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 33,
+                "verse": "1-20"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 34:1-31",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 34,
+                "verse": "1-31"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 35:1-12",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 35,
+                "verse": "1-12"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

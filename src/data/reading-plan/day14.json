@@ -1,0 +1,65 @@
+[
+  {
+    "id": 14,
+    "title": "Exodus 6–10",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Exodus 6:9-30",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 6,
+                "verse": "9-30"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 7:1-25",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 7,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 8:1-32",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 8,
+                "verse": "1-32"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 9:1-35",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 9,
+                "verse": "1-35"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 10:1-14",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 10,
+                "verse": "1-14"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

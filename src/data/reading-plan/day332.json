@@ -1,0 +1,55 @@
+[
+  {
+    "id": 332,
+    "title": "Acts 7–10",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Acts 7:60",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 7,
+                "verse": "60"
+              }
+            ]
+          },
+          {
+            "title": "Acts 8:1-40",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 8,
+                "verse": "1-40"
+              }
+            ]
+          },
+          {
+            "title": "Acts 9:1-43",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 9,
+                "verse": "1-43"
+              }
+            ]
+          },
+          {
+            "title": "Acts 10:1-44",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 10,
+                "verse": "1-44"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

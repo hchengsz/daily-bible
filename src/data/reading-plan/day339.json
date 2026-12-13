@@ -1,0 +1,65 @@
+[
+  {
+    "id": 339,
+    "title": "Acts 25–1",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Acts 25:20-27",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 25,
+                "verse": "20-27"
+              }
+            ]
+          },
+          {
+            "title": "Acts 26:1-32",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 26,
+                "verse": "1-32"
+              }
+            ]
+          },
+          {
+            "title": "Acts 27:1-44",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 27,
+                "verse": "1-44"
+              }
+            ]
+          },
+          {
+            "title": "Acts 28:1-31",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 28,
+                "verse": "1-31"
+              }
+            ]
+          },
+          {
+            "title": "Romans 1:1-13",
+            "references": [
+              {
+                "book": "Romans",
+                "chapter": 1,
+                "verse": "1-13"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

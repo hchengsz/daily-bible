@@ -1,0 +1,55 @@
+[
+  {
+    "id": 310,
+    "title": "Mark 3–6",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Mark 3:31-35",
+            "references": [
+              {
+                "book": "Mark",
+                "chapter": 3,
+                "verse": "31-35"
+              }
+            ]
+          },
+          {
+            "title": "Mark 4:1-41",
+            "references": [
+              {
+                "book": "Mark",
+                "chapter": 4,
+                "verse": "1-41"
+              }
+            ]
+          },
+          {
+            "title": "Mark 5:1-43",
+            "references": [
+              {
+                "book": "Mark",
+                "chapter": 5,
+                "verse": "1-43"
+              }
+            ]
+          },
+          {
+            "title": "Mark 6:1-39",
+            "references": [
+              {
+                "book": "Mark",
+                "chapter": 6,
+                "verse": "1-39"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

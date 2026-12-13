@@ -1,0 +1,65 @@
+[
+  {
+    "id": 319,
+    "title": "Luke 12–16",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Luke 12:37-59",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 12,
+                "verse": "37-59"
+              }
+            ]
+          },
+          {
+            "title": "Luke 13:1-35",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 13,
+                "verse": "1-35"
+              }
+            ]
+          },
+          {
+            "title": "Luke 14:1-35",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 14,
+                "verse": "1-35"
+              }
+            ]
+          },
+          {
+            "title": "Luke 15:1-32",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 15,
+                "verse": "1-32"
+              }
+            ]
+          },
+          {
+            "title": "Luke 16:1-3",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 16,
+                "verse": "1-3"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

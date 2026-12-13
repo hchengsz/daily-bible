@@ -1,0 +1,55 @@
+[
+  {
+    "id": 31,
+    "title": "Numbers 6–9",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Numbers 6:17-27",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 6,
+                "verse": "17-27"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 7:1-89",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 7,
+                "verse": "1-89"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 8:1-26",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 8,
+                "verse": "1-26"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 9:1-2",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 9,
+                "verse": "1-2"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

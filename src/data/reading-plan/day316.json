@@ -1,0 +1,45 @@
+[
+  {
+    "id": 316,
+    "title": "Luke 5–7",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Luke 5:5-39",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 5,
+                "verse": "5-39"
+              }
+            ]
+          },
+          {
+            "title": "Luke 6:1-49",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 6,
+                "verse": "1-49"
+              }
+            ]
+          },
+          {
+            "title": "Luke 7:1-44",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 7,
+                "verse": "1-44"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

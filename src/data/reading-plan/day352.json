@@ -1,0 +1,95 @@
+[
+  {
+    "id": 352,
+    "title": "Colossians 3–1",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Colossians 3:14-25",
+            "references": [
+              {
+                "book": "Colossians",
+                "chapter": 3,
+                "verse": "14-25"
+              }
+            ]
+          },
+          {
+            "title": "Colossians 4:1-18",
+            "references": [
+              {
+                "book": "Colossians",
+                "chapter": 4,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "1 Thessalonians 1:1-10",
+            "references": [
+              {
+                "book": "1 Thessalonians",
+                "chapter": 1,
+                "verse": "1-10"
+              }
+            ]
+          },
+          {
+            "title": "1 Thessalonians 2:1-20",
+            "references": [
+              {
+                "book": "1 Thessalonians",
+                "chapter": 2,
+                "verse": "1-20"
+              }
+            ]
+          },
+          {
+            "title": "1 Thessalonians 3:1-13",
+            "references": [
+              {
+                "book": "1 Thessalonians",
+                "chapter": 3,
+                "verse": "1-13"
+              }
+            ]
+          },
+          {
+            "title": "1 Thessalonians 4:1-18",
+            "references": [
+              {
+                "book": "1 Thessalonians",
+                "chapter": 4,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "1 Thessalonians 5:1-28",
+            "references": [
+              {
+                "book": "1 Thessalonians",
+                "chapter": 5,
+                "verse": "1-28"
+              }
+            ]
+          },
+          {
+            "title": "2 Thessalonians 1:1-9",
+            "references": [
+              {
+                "book": "2 Thessalonians",
+                "chapter": 1,
+                "verse": "1-9"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

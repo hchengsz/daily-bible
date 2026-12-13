@@ -1,0 +1,65 @@
+[
+  {
+    "id": 48,
+    "title": "Joshua 8–12",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Joshua 8:14-35",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 8,
+                "verse": "14-35"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 9:1-27",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 9,
+                "verse": "1-27"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 10:1-43",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 10,
+                "verse": "1-43"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 11:1-23",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 11,
+                "verse": "1-23"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 12:1-13",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 12,
+                "verse": "1-13"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

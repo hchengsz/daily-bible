@@ -1,0 +1,65 @@
+[
+  {
+    "id": 330,
+    "title": "John 21–4",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "John 21:22-25",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 21,
+                "verse": "22-25"
+              }
+            ]
+          },
+          {
+            "title": "Acts 1:1-26",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 1,
+                "verse": "1-26"
+              }
+            ]
+          },
+          {
+            "title": "Acts 2:1-47",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 2,
+                "verse": "1-47"
+              }
+            ]
+          },
+          {
+            "title": "Acts 3:1-26",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 3,
+                "verse": "1-26"
+              }
+            ]
+          },
+          {
+            "title": "Acts 4:1-25",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 4,
+                "verse": "1-25"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

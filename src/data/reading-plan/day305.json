@@ -1,0 +1,65 @@
+[
+  {
+    "id": 305,
+    "title": "Matthew 16–20",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Matthew 16:1-28",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 16,
+                "verse": "1-28"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 17:1-27",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 17,
+                "verse": "1-27"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 18:1-35",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 18,
+                "verse": "1-35"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 19:1-30",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 19,
+                "verse": "1-30"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 20:1-8",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 20,
+                "verse": "1-8"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

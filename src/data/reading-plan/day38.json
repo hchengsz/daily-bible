@@ -1,0 +1,55 @@
+[
+  {
+    "id": 38,
+    "title": "Numbers 32–35",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Numbers 32:18-42",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 32,
+                "verse": "18-42"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 33:1-56",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 33,
+                "verse": "1-56"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 34:1-29",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 34,
+                "verse": "1-29"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 35:1-18",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 35,
+                "verse": "1-18"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

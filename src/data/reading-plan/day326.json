@@ -1,0 +1,55 @@
+[
+  {
+    "id": 326,
+    "title": "John 8–11",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "John 8:27-59",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 8,
+                "verse": "27-59"
+              }
+            ]
+          },
+          {
+            "title": "John 9:1-41",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 9,
+                "verse": "1-41"
+              }
+            ]
+          },
+          {
+            "title": "John 10:1-42",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 10,
+                "verse": "1-42"
+              }
+            ]
+          },
+          {
+            "title": "John 11:1-12",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 11,
+                "verse": "1-12"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "id": 345,
+    "title": "1 Corinthians 12–15",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "1 Corinthians 12:1-31",
+            "references": [
+              {
+                "book": "1 Corinthians",
+                "chapter": 12,
+                "verse": "1-31"
+              }
+            ]
+          },
+          {
+            "title": "1 Corinthians 13:1-13",
+            "references": [
+              {
+                "book": "1 Corinthians",
+                "chapter": 13,
+                "verse": "1-13"
+              }
+            ]
+          },
+          {
+            "title": "1 Corinthians 14:1-40",
+            "references": [
+              {
+                "book": "1 Corinthians",
+                "chapter": 14,
+                "verse": "1-40"
+              }
+            ]
+          },
+          {
+            "title": "1 Corinthians 15:1-44",
+            "references": [
+              {
+                "book": "1 Corinthians",
+                "chapter": 15,
+                "verse": "1-44"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

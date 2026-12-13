@@ -1,0 +1,75 @@
+[
+  {
+    "id": 26,
+    "title": "Leviticus 15–20",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Leviticus 15:32-33",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 15,
+                "verse": "32-33"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 16:1-34",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 16,
+                "verse": "1-34"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 17:1-16",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 17,
+                "verse": "1-16"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 18:1-30",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 18,
+                "verse": "1-30"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 19:1-37",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 19,
+                "verse": "1-37"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 20:1-9",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 20,
+                "verse": "1-9"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

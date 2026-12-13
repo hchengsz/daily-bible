@@ -1,0 +1,65 @@
+[
+  {
+    "id": 15,
+    "title": "Exodus 10–14",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Exodus 10:15-29",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 10,
+                "verse": "15-29"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 11:1-10",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 11,
+                "verse": "1-10"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 12:1-51",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 12,
+                "verse": "1-51"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 13:1-22",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 13,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 14:1-30",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 14,
+                "verse": "1-30"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

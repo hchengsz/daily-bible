@@ -1,0 +1,85 @@
+[
+  {
+    "id": 358,
+    "title": "James 2–3",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "James 2:6-26",
+            "references": [
+              {
+                "book": "James",
+                "chapter": 2,
+                "verse": "6-26"
+              }
+            ]
+          },
+          {
+            "title": "James 3:1-18",
+            "references": [
+              {
+                "book": "James",
+                "chapter": 3,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "James 4:1-17",
+            "references": [
+              {
+                "book": "James",
+                "chapter": 4,
+                "verse": "1-17"
+              }
+            ]
+          },
+          {
+            "title": "James 5:1-20",
+            "references": [
+              {
+                "book": "James",
+                "chapter": 5,
+                "verse": "1-20"
+              }
+            ]
+          },
+          {
+            "title": "1 Peter 1:1-25",
+            "references": [
+              {
+                "book": "1 Peter",
+                "chapter": 1,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "1 Peter 2:1-25",
+            "references": [
+              {
+                "book": "1 Peter",
+                "chapter": 2,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "1 Peter 3:1-2",
+            "references": [
+              {
+                "book": "1 Peter",
+                "chapter": 3,
+                "verse": "1-2"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

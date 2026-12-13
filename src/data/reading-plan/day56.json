@@ -1,0 +1,65 @@
+[
+  {
+    "id": 56,
+    "title": "Judges 19–2",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Judges 19:16-30",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 19,
+                "verse": "16-30"
+              }
+            ]
+          },
+          {
+            "title": "Judges 20:1-48",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 20,
+                "verse": "1-48"
+              }
+            ]
+          },
+          {
+            "title": "Judges 21:1-25",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 21,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "Ruth 1:1-22",
+            "references": [
+              {
+                "book": "Ruth",
+                "chapter": 1,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "Ruth 2:1-18",
+            "references": [
+              {
+                "book": "Ruth",
+                "chapter": 2,
+                "verse": "1-18"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

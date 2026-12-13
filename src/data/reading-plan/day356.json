@@ -1,0 +1,75 @@
+[
+  {
+    "id": 356,
+    "title": "Hebrews 5–10",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Hebrews 5:13-14",
+            "references": [
+              {
+                "book": "Hebrews",
+                "chapter": 5,
+                "verse": "13-14"
+              }
+            ]
+          },
+          {
+            "title": "Hebrews 6:1-20",
+            "references": [
+              {
+                "book": "Hebrews",
+                "chapter": 6,
+                "verse": "1-20"
+              }
+            ]
+          },
+          {
+            "title": "Hebrews 7:1-28",
+            "references": [
+              {
+                "book": "Hebrews",
+                "chapter": 7,
+                "verse": "1-28"
+              }
+            ]
+          },
+          {
+            "title": "Hebrews 8:1-13",
+            "references": [
+              {
+                "book": "Hebrews",
+                "chapter": 8,
+                "verse": "1-13"
+              }
+            ]
+          },
+          {
+            "title": "Hebrews 9:1-28",
+            "references": [
+              {
+                "book": "Hebrews",
+                "chapter": 9,
+                "verse": "1-28"
+              }
+            ]
+          },
+          {
+            "title": "Hebrews 10:1-37",
+            "references": [
+              {
+                "book": "Hebrews",
+                "chapter": 10,
+                "verse": "1-37"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

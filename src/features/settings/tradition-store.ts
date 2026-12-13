@@ -1,7 +1,7 @@
 import { create } from "zustand";
 import { progressStorage } from "../progress/progress-storage";
 
-export type Tradition = "catholic" | "protestant" | "exploring";
+export type Tradition = "catholic";
 const STORAGE_KEY = "faith-tradition";
 export const useTraditionStore = create<{
   tradition: Tradition | null;
@@ -16,7 +16,7 @@ export function loadTradition() {
     try {
       const raw = await progressStorage.getItem(STORAGE_KEY);
       const value = raw ? JSON.parse(raw) : null;
-      const tradition = value === "catholic" || value === "protestant" || value === "exploring" ? value : null;
+      const tradition: Tradition = "catholic";
       useTraditionStore.setState({ tradition, hydrated: true, error: null });
     } catch {
       useTraditionStore.setState({ error: "Could not load your settings. Please try again." });
@@ -26,6 +26,6 @@ export function loadTradition() {
 }
 
 export async function saveTradition(tradition: Tradition) {
-  await progressStorage.setItem(STORAGE_KEY, JSON.stringify(tradition));
-  useTraditionStore.setState({ tradition, hydrated: true, error: null });
+  await progressStorage.setItem(STORAGE_KEY, JSON.stringify("catholic"));
+  useTraditionStore.setState({ tradition: "catholic", hydrated: true, error: null });
 }

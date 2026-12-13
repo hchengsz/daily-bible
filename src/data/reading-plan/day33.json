@@ -1,0 +1,55 @@
+[
+  {
+    "id": 33,
+    "title": "Numbers 13–16",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Numbers 13:21-33",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 13,
+                "verse": "21-33"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 14:1-45",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 14,
+                "verse": "1-45"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 15:1-41",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 15,
+                "verse": "1-41"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 16:1-29",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 16,
+                "verse": "1-29"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

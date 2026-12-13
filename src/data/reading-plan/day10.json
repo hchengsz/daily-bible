@@ -1,0 +1,55 @@
+[
+  {
+    "id": 10,
+    "title": "Genesis 39–42",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Genesis 39:3-23",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 39,
+                "verse": "3-23"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 40:1-23",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 40,
+                "verse": "1-23"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 41:1-57",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 41,
+                "verse": "1-57"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 42:1-27",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 42,
+                "verse": "1-27"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

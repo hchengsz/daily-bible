@@ -1,0 +1,65 @@
+[
+  {
+    "id": 40,
+    "title": "Deuteronomy 3–7",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Deuteronomy 3:17-29",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 3,
+                "verse": "17-29"
+              }
+            ]
+          },
+          {
+            "title": "Deuteronomy 4:1-49",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 4,
+                "verse": "1-49"
+              }
+            ]
+          },
+          {
+            "title": "Deuteronomy 5:1-33",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 5,
+                "verse": "1-33"
+              }
+            ]
+          },
+          {
+            "title": "Deuteronomy 6:1-25",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 6,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "Deuteronomy 7:1-8",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 7,
+                "verse": "1-8"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

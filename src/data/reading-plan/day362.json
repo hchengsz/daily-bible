@@ -1,0 +1,105 @@
+[
+  {
+    "id": 362,
+    "title": "Revelation 6–14",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Revelation 6:17",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 6,
+                "verse": "17"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 7:1-17",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 7,
+                "verse": "1-17"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 8:1-13",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 8,
+                "verse": "1-13"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 9:1-21",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 9,
+                "verse": "1-21"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 10:1-11",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 10,
+                "verse": "1-11"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 11:1-19",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 11,
+                "verse": "1-19"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 12:1-17",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 12,
+                "verse": "1-17"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 13:1-18",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 13,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 14:1-11",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 14,
+                "verse": "1-11"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

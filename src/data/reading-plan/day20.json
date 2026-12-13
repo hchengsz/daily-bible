@@ -1,0 +1,65 @@
+[
+  {
+    "id": 20,
+    "title": "Exodus 31–35",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Exodus 31:12-18",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 31,
+                "verse": "12-18"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 32:1-35",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 32,
+                "verse": "1-35"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 33:1-23",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 33,
+                "verse": "1-23"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 34:1-35",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 34,
+                "verse": "1-35"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 35:1-28",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 35,
+                "verse": "1-28"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

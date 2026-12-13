@@ -1,0 +1,115 @@
+[
+  {
+    "id": 323,
+    "title": "Luke 24–3",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Luke 24:17-53",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 24,
+                "verse": "17-53"
+              }
+            ]
+          },
+          {
+            "title": "John 1:2-18",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 1,
+                "verse": "2-18"
+              }
+            ]
+          },
+          {
+            "title": "John 1:20-28",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 1,
+                "verse": "20-28"
+              }
+            ]
+          },
+          {
+            "title": "John 1:30-34",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 1,
+                "verse": "30-34"
+              }
+            ]
+          },
+          {
+            "title": "John 1:36-42",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 1,
+                "verse": "36-42"
+              }
+            ]
+          },
+          {
+            "title": "John 1:44-51",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 1,
+                "verse": "44-51"
+              }
+            ]
+          },
+          {
+            "title": "John 2:2-12",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 2,
+                "verse": "2-12"
+              }
+            ]
+          },
+          {
+            "title": "John 2:14-25",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 2,
+                "verse": "14-25"
+              }
+            ]
+          },
+          {
+            "title": "John 3:2-21",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 3,
+                "verse": "2-21"
+              }
+            ]
+          },
+          {
+            "title": "John 3:23-24",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 3,
+                "verse": "23-24"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

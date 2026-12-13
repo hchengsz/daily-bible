@@ -1,0 +1,75 @@
+[
+  {
+    "id": 54,
+    "title": "Judges 9–14",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Judges 9:30-57",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 9,
+                "verse": "30-57"
+              }
+            ]
+          },
+          {
+            "title": "Judges 10:1-18",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 10,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "Judges 11:1-40",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 11,
+                "verse": "1-40"
+              }
+            ]
+          },
+          {
+            "title": "Judges 12:1-15",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 12,
+                "verse": "1-15"
+              }
+            ]
+          },
+          {
+            "title": "Judges 13:1-25",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 13,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "Judges 14:1-2",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 14,
+                "verse": "1-2"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

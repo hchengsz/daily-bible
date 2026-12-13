@@ -1,0 +1,85 @@
+[
+  {
+    "id": 87,
+    "title": "1 Chronicles 29–6",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "1 Chronicles 29:14-30",
+            "references": [
+              {
+                "book": "1 Chronicles",
+                "chapter": 29,
+                "verse": "14-30"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 1:1-17",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 1,
+                "verse": "1-17"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 2:1-18",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 2,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 3:1-17",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 3,
+                "verse": "1-17"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 4:1-22",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 4,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 5:1-14",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 5,
+                "verse": "1-14"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 6:1-23",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 6,
+                "verse": "1-23"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

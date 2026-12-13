@@ -1,0 +1,75 @@
+[
+  {
+    "id": 88,
+    "title": "2 Chronicles 6–11",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "2 Chronicles 6:24-42",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 6,
+                "verse": "24-42"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 7:1-22",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 7,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 8:1-18",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 8,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 9:1-31",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 9,
+                "verse": "1-31"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 10:1-19",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 10,
+                "verse": "1-19"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 11:1-19",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 11,
+                "verse": "1-19"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

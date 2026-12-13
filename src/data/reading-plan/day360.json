@@ -1,0 +1,85 @@
+[
+  {
+    "id": 360,
+    "title": "1 John 2–1",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "1 John 2:5-29",
+            "references": [
+              {
+                "book": "1 John",
+                "chapter": 2,
+                "verse": "5-29"
+              }
+            ]
+          },
+          {
+            "title": "1 John 3:1-24",
+            "references": [
+              {
+                "book": "1 John",
+                "chapter": 3,
+                "verse": "1-24"
+              }
+            ]
+          },
+          {
+            "title": "1 John 4:1-21",
+            "references": [
+              {
+                "book": "1 John",
+                "chapter": 4,
+                "verse": "1-21"
+              }
+            ]
+          },
+          {
+            "title": "1 John 5:1-21",
+            "references": [
+              {
+                "book": "1 John",
+                "chapter": 5,
+                "verse": "1-21"
+              }
+            ]
+          },
+          {
+            "title": "2 John 1:1-13",
+            "references": [
+              {
+                "book": "2 John",
+                "chapter": 1,
+                "verse": "1-13"
+              }
+            ]
+          },
+          {
+            "title": "3 John 1:1-15",
+            "references": [
+              {
+                "book": "3 John",
+                "chapter": 1,
+                "verse": "1-15"
+              }
+            ]
+          },
+          {
+            "title": "Jude 1:1-9",
+            "references": [
+              {
+                "book": "Jude",
+                "chapter": 1,
+                "verse": "1-9"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

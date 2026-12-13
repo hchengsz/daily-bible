@@ -1,0 +1,75 @@
+[
+  {
+    "id": 125,
+    "title": "Proverbs 1–6",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Proverbs 1:17-33",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 1,
+                "verse": "17-33"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 2:1-22",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 2,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 3:1-35",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 3,
+                "verse": "1-35"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 4:1-27",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 4,
+                "verse": "1-27"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 5:1-23",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 5,
+                "verse": "1-23"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 6:1-4",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 6,
+                "verse": "1-4"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

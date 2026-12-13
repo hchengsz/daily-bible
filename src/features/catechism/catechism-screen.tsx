@@ -37,7 +37,7 @@ const HEADER_EXPANDED_HEIGHT = 112;
 const HEADER_COMPACT_HEIGHT = 80;
 const HEADER_COLLAPSE_DISTANCE = 72;
 const AI_TRANSLATE_PATH = "/api/ai-translate";
-const API_ORIGIN = (process.env.EXPO_PUBLIC_API_ORIGIN ?? "").replace(/\/$/, "");
+const API_ORIGIN = (process.env.EXPO_PUBLIC_TRANSLATE_API_ORIGIN ?? process.env.EXPO_PUBLIC_API_ORIGIN ?? "").replace(/\/$/, "");
 const AI_TRANSLATE_ENDPOINT = API_ORIGIN ? `${API_ORIGIN}${AI_TRANSLATE_PATH}` : AI_TRANSLATE_PATH;
 const HEADER_MONTH_FORMATTER = new Intl.DateTimeFormat("en-US", {
   day: "2-digit",

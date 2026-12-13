@@ -1,0 +1,75 @@
+[
+  {
+    "id": 22,
+    "title": "Exodus 39–4",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Exodus 39:24-43",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 39,
+                "verse": "24-43"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 40:1-38",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 40,
+                "verse": "1-38"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 1:1-17",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 1,
+                "verse": "1-17"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 2:1-16",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 2,
+                "verse": "1-16"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 3:1-17",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 3,
+                "verse": "1-17"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 4:1-20",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 4,
+                "verse": "1-20"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

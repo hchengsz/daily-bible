@@ -1,0 +1,95 @@
+[
+  {
+    "id": 359,
+    "title": "1 Peter 3–2",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "1 Peter 3:3-22",
+            "references": [
+              {
+                "book": "1 Peter",
+                "chapter": 3,
+                "verse": "3-22"
+              }
+            ]
+          },
+          {
+            "title": "1 Peter 4:1-19",
+            "references": [
+              {
+                "book": "1 Peter",
+                "chapter": 4,
+                "verse": "1-19"
+              }
+            ]
+          },
+          {
+            "title": "1 Peter 5:1-14",
+            "references": [
+              {
+                "book": "1 Peter",
+                "chapter": 5,
+                "verse": "1-14"
+              }
+            ]
+          },
+          {
+            "title": "2 Peter 1:1-21",
+            "references": [
+              {
+                "book": "2 Peter",
+                "chapter": 1,
+                "verse": "1-21"
+              }
+            ]
+          },
+          {
+            "title": "2 Peter 2:1-22",
+            "references": [
+              {
+                "book": "2 Peter",
+                "chapter": 2,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "2 Peter 3:1-18",
+            "references": [
+              {
+                "book": "2 Peter",
+                "chapter": 3,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "1 John 1:1-10",
+            "references": [
+              {
+                "book": "1 John",
+                "chapter": 1,
+                "verse": "1-10"
+              }
+            ]
+          },
+          {
+            "title": "1 John 2:1-4",
+            "references": [
+              {
+                "book": "1 John",
+                "chapter": 2,
+                "verse": "1-4"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "id": 127,
+    "title": "Proverbs 10–14",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Proverbs 10:17-32",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 10,
+                "verse": "17-32"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 11:1-31",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 11,
+                "verse": "1-31"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 12:1-28",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 12,
+                "verse": "1-28"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 13:1-25",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 13,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 14:1-28",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 14,
+                "verse": "1-28"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

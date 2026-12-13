@@ -1,0 +1,85 @@
+[
+  {
+    "id": 63,
+    "title": "1 Samuel 27–2",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "1 Samuel 27:6-12",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 27,
+                "verse": "6-12"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 28:1-25",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 28,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 29:1-11",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 29,
+                "verse": "1-11"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 30:1-31",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 30,
+                "verse": "1-31"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 31:1-13",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 31,
+                "verse": "1-13"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 1:1-27",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 1,
+                "verse": "1-27"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 2:1-14",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 2,
+                "verse": "1-14"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

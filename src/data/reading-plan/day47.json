@@ -1,0 +1,85 @@
+[
+  {
+    "id": 47,
+    "title": "Joshua 2–8",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Joshua 2:19-24",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 2,
+                "verse": "19-24"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 3:1-17",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 3,
+                "verse": "1-17"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 4:1-24",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 4,
+                "verse": "1-24"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 5:1-15",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 5,
+                "verse": "1-15"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 6:1-27",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 6,
+                "verse": "1-27"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 7:1-26",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 7,
+                "verse": "1-26"
+              }
+            ]
+          },
+          {
+            "title": "Joshua 8:1-13",
+            "references": [
+              {
+                "book": "Joshua",
+                "chapter": 8,
+                "verse": "1-13"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

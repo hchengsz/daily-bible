@@ -1,0 +1,55 @@
+[
+  {
+    "id": 313,
+    "title": "Mark 12–15",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Mark 12:30-44",
+            "references": [
+              {
+                "book": "Mark",
+                "chapter": 12,
+                "verse": "30-44"
+              }
+            ]
+          },
+          {
+            "title": "Mark 13:1-37",
+            "references": [
+              {
+                "book": "Mark",
+                "chapter": 13,
+                "verse": "1-37"
+              }
+            ]
+          },
+          {
+            "title": "Mark 14:1-72",
+            "references": [
+              {
+                "book": "Mark",
+                "chapter": 14,
+                "verse": "1-72"
+              }
+            ]
+          },
+          {
+            "title": "Mark 15:1-4",
+            "references": [
+              {
+                "book": "Mark",
+                "chapter": 15,
+                "verse": "1-4"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

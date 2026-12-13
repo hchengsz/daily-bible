@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "title": "Genesis 1–5",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Genesis 1:1-31",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 1,
+                "verse": "1-31"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 2:1-25",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 2,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 3:1-24",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 3,
+                "verse": "1-24"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 4:1-26",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 4,
+                "verse": "1-26"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 5:1-22",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 5,
+                "verse": "1-22"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

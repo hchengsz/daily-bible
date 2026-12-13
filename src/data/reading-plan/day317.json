@@ -1,0 +1,55 @@
+[
+  {
+    "id": 317,
+    "title": "Luke 7–10",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Luke 7:45-50",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 7,
+                "verse": "45-50"
+              }
+            ]
+          },
+          {
+            "title": "Luke 8:1-56",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 8,
+                "verse": "1-56"
+              }
+            ]
+          },
+          {
+            "title": "Luke 9:1-62",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 9,
+                "verse": "1-62"
+              }
+            ]
+          },
+          {
+            "title": "Luke 10:1-4",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 10,
+                "verse": "1-4"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

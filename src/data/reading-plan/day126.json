@@ -1,0 +1,65 @@
+[
+  {
+    "id": 126,
+    "title": "Proverbs 6–10",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Proverbs 6:5-35",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 6,
+                "verse": "5-35"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 7:1-27",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 7,
+                "verse": "1-27"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 8:1-36",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 8,
+                "verse": "1-36"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 9:1-18",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 9,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "Proverbs 10:1-16",
+            "references": [
+              {
+                "book": "Proverbs",
+                "chapter": 10,
+                "verse": "1-16"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

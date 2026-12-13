@@ -1,0 +1,75 @@
+[
+  {
+    "id": 55,
+    "title": "Judges 14–19",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Judges 14:3-20",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 14,
+                "verse": "3-20"
+              }
+            ]
+          },
+          {
+            "title": "Judges 15:1-20",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 15,
+                "verse": "1-20"
+              }
+            ]
+          },
+          {
+            "title": "Judges 16:1-31",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 16,
+                "verse": "1-31"
+              }
+            ]
+          },
+          {
+            "title": "Judges 17:1-13",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 17,
+                "verse": "1-13"
+              }
+            ]
+          },
+          {
+            "title": "Judges 18:1-31",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 18,
+                "verse": "1-31"
+              }
+            ]
+          },
+          {
+            "title": "Judges 19:1-15",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 19,
+                "verse": "1-15"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

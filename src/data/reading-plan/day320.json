@@ -1,0 +1,55 @@
+[
+  {
+    "id": 320,
+    "title": "Luke 16–19",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Luke 16:4-31",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 16,
+                "verse": "4-31"
+              }
+            ]
+          },
+          {
+            "title": "Luke 17:1-37",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 17,
+                "verse": "1-37"
+              }
+            ]
+          },
+          {
+            "title": "Luke 18:1-43",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 18,
+                "verse": "1-43"
+              }
+            ]
+          },
+          {
+            "title": "Luke 19:1-20",
+            "references": [
+              {
+                "book": "Luke",
+                "chapter": 19,
+                "verse": "1-20"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

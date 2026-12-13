@@ -1,0 +1,65 @@
+[
+  {
+    "id": 77,
+    "title": "2 Kings 8–12",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "2 Kings 8:1-29",
+            "references": [
+              {
+                "book": "2 Kings",
+                "chapter": 8,
+                "verse": "1-29"
+              }
+            ]
+          },
+          {
+            "title": "2 Kings 9:1-37",
+            "references": [
+              {
+                "book": "2 Kings",
+                "chapter": 9,
+                "verse": "1-37"
+              }
+            ]
+          },
+          {
+            "title": "2 Kings 10:1-36",
+            "references": [
+              {
+                "book": "2 Kings",
+                "chapter": 10,
+                "verse": "1-36"
+              }
+            ]
+          },
+          {
+            "title": "2 Kings 11:1-21",
+            "references": [
+              {
+                "book": "2 Kings",
+                "chapter": 11,
+                "verse": "1-21"
+              }
+            ]
+          },
+          {
+            "title": "2 Kings 12:1-5",
+            "references": [
+              {
+                "book": "2 Kings",
+                "chapter": 12,
+                "verse": "1-5"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "id": 325,
+    "title": "John 6–8",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "John 6:23-71",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 6,
+                "verse": "23-71"
+              }
+            ]
+          },
+          {
+            "title": "John 7:1-53",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 7,
+                "verse": "1-53"
+              }
+            ]
+          },
+          {
+            "title": "John 8:1-26",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 8,
+                "verse": "1-26"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

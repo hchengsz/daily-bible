@@ -1,0 +1,35 @@
+[
+  {
+    "id": 308,
+    "title": "Matthew 26–27",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Matthew 26:3-75",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 26,
+                "verse": "3-75"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 27:1-55",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 27,
+                "verse": "1-55"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -73,7 +73,7 @@ export async function translateWithLocalCache(
   const unique = [...new Map(missing.map(chunk => [chunk.text, chunk])).values()];
   const translated = await request(unique);
   if (unique.some(chunk => typeof translated[chunk.id] !== "string" || !translated[chunk.id].trim())) {
-    throw new Error("The AI translation is incomplete. Please try again.");
+    throw new Error("The translation is incomplete. Please try again.");
   }
   const bySource = new Map<string, string>();
   for (const chunk of unique) {

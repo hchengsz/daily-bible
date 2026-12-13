@@ -1,0 +1,65 @@
+[
+  {
+    "id": 27,
+    "title": "Leviticus 20–24",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Leviticus 20:10-27",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 20,
+                "verse": "10-27"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 21:1-24",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 21,
+                "verse": "1-24"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 22:1-33",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 22,
+                "verse": "1-33"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 23:1-44",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 23,
+                "verse": "1-44"
+              }
+            ]
+          },
+          {
+            "title": "Leviticus 24:1-9",
+            "references": [
+              {
+                "book": "Leviticus",
+                "chapter": 24,
+                "verse": "1-9"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

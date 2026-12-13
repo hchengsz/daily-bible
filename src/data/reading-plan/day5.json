@@ -1,0 +1,65 @@
+[
+  {
+    "id": 5,
+    "title": "Genesis 20–24",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Genesis 20:17-18",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 20,
+                "verse": "17-18"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 21:1-34",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 21,
+                "verse": "1-34"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 22:1-24",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 22,
+                "verse": "1-24"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 23:1-20",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 23,
+                "verse": "1-20"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 24:1-48",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 24,
+                "verse": "1-48"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

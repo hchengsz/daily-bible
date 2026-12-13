@@ -1,0 +1,65 @@
+[
+  {
+    "id": 86,
+    "title": "1 Chronicles 25–29",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "1 Chronicles 25:4-31",
+            "references": [
+              {
+                "book": "1 Chronicles",
+                "chapter": 25,
+                "verse": "4-31"
+              }
+            ]
+          },
+          {
+            "title": "1 Chronicles 26:1-32",
+            "references": [
+              {
+                "book": "1 Chronicles",
+                "chapter": 26,
+                "verse": "1-32"
+              }
+            ]
+          },
+          {
+            "title": "1 Chronicles 27:1-34",
+            "references": [
+              {
+                "book": "1 Chronicles",
+                "chapter": 27,
+                "verse": "1-34"
+              }
+            ]
+          },
+          {
+            "title": "1 Chronicles 28:1-21",
+            "references": [
+              {
+                "book": "1 Chronicles",
+                "chapter": 28,
+                "verse": "1-21"
+              }
+            ]
+          },
+          {
+            "title": "1 Chronicles 29:1-13",
+            "references": [
+              {
+                "book": "1 Chronicles",
+                "chapter": 29,
+                "verse": "1-13"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

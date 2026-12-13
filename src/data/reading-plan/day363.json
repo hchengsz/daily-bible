@@ -1,0 +1,95 @@
+[
+  {
+    "id": 363,
+    "title": "Revelation 14–21",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Revelation 14:12-20",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 14,
+                "verse": "12-20"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 15:1-8",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 15,
+                "verse": "1-8"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 16:1-21",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 16,
+                "verse": "1-21"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 17:1-18",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 17,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 18:1-24",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 18,
+                "verse": "1-24"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 19:1-21",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 19,
+                "verse": "1-21"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 20:1-15",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 20,
+                "verse": "1-15"
+              }
+            ]
+          },
+          {
+            "title": "Revelation 21:1-12",
+            "references": [
+              {
+                "book": "Revelation",
+                "chapter": 21,
+                "verse": "1-12"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

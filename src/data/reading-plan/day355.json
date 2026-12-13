@@ -1,0 +1,95 @@
+[
+  {
+    "id": 355,
+    "title": "Titus 2–5",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Titus 2:7-15",
+            "references": [
+              {
+                "book": "Titus",
+                "chapter": 2,
+                "verse": "7-15"
+              }
+            ]
+          },
+          {
+            "title": "Titus 3:1-15",
+            "references": [
+              {
+                "book": "Titus",
+                "chapter": 3,
+                "verse": "1-15"
+              }
+            ]
+          },
+          {
+            "title": "Philemon 1:1-25",
+            "references": [
+              {
+                "book": "Philemon",
+                "chapter": 1,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "Hebrews 1:1-14",
+            "references": [
+              {
+                "book": "Hebrews",
+                "chapter": 1,
+                "verse": "1-14"
+              }
+            ]
+          },
+          {
+            "title": "Hebrews 2:1-18",
+            "references": [
+              {
+                "book": "Hebrews",
+                "chapter": 2,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "Hebrews 3:1-19",
+            "references": [
+              {
+                "book": "Hebrews",
+                "chapter": 3,
+                "verse": "1-19"
+              }
+            ]
+          },
+          {
+            "title": "Hebrews 4:1-16",
+            "references": [
+              {
+                "book": "Hebrews",
+                "chapter": 4,
+                "verse": "1-16"
+              }
+            ]
+          },
+          {
+            "title": "Hebrews 5:1-12",
+            "references": [
+              {
+                "book": "Hebrews",
+                "chapter": 5,
+                "verse": "1-12"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

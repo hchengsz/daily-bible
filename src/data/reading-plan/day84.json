@@ -1,0 +1,65 @@
+[
+  {
+    "id": 84,
+    "title": "1 Chronicles 15–19",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "1 Chronicles 15:3-29",
+            "references": [
+              {
+                "book": "1 Chronicles",
+                "chapter": 15,
+                "verse": "3-29"
+              }
+            ]
+          },
+          {
+            "title": "1 Chronicles 16:1-43",
+            "references": [
+              {
+                "book": "1 Chronicles",
+                "chapter": 16,
+                "verse": "1-43"
+              }
+            ]
+          },
+          {
+            "title": "1 Chronicles 17:1-27",
+            "references": [
+              {
+                "book": "1 Chronicles",
+                "chapter": 17,
+                "verse": "1-27"
+              }
+            ]
+          },
+          {
+            "title": "1 Chronicles 18:1-17",
+            "references": [
+              {
+                "book": "1 Chronicles",
+                "chapter": 18,
+                "verse": "1-17"
+              }
+            ]
+          },
+          {
+            "title": "1 Chronicles 19:1-14",
+            "references": [
+              {
+                "book": "1 Chronicles",
+                "chapter": 19,
+                "verse": "1-14"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

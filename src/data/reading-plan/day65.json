@@ -1,0 +1,85 @@
+[
+  {
+    "id": 65,
+    "title": "2 Samuel 7–13",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "2 Samuel 7:12-29",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 7,
+                "verse": "12-29"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 8:1-18",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 8,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 9:1-13",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 9,
+                "verse": "1-13"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 10:1-19",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 10,
+                "verse": "1-19"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 11:1-27",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 11,
+                "verse": "1-27"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 12:1-31",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 12,
+                "verse": "1-31"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 13:1-2",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 13,
+                "verse": "1-2"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

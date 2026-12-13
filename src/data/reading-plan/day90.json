@@ -1,0 +1,85 @@
+[
+  {
+    "id": 90,
+    "title": "2 Chronicles 18–24",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "2 Chronicles 18:20-34",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 18,
+                "verse": "20-34"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 19:1-11",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 19,
+                "verse": "1-11"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 20:1-37",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 20,
+                "verse": "1-37"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 21:1-20",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 21,
+                "verse": "1-20"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 22:1-12",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 22,
+                "verse": "1-12"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 23:1-21",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 23,
+                "verse": "1-21"
+              }
+            ]
+          },
+          {
+            "title": "2 Chronicles 24:1-12",
+            "references": [
+              {
+                "book": "2 Chronicles",
+                "chapter": 24,
+                "verse": "1-12"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

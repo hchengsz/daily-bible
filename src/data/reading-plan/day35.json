@@ -1,0 +1,65 @@
+[
+  {
+    "id": 35,
+    "title": "Numbers 21–25",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Numbers 21:12-35",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 21,
+                "verse": "12-35"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 22:1-41",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 22,
+                "verse": "1-41"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 23:1-30",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 23,
+                "verse": "1-30"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 24:1-25",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 24,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 25:1-8",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 25,
+                "verse": "1-8"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

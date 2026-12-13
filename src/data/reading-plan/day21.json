@@ -1,0 +1,65 @@
+[
+  {
+    "id": 21,
+    "title": "Exodus 35–39",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Exodus 35:29-35",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 35,
+                "verse": "29-35"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 36:1-38",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 36,
+                "verse": "1-38"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 37:1-29",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 37,
+                "verse": "1-29"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 38:1-31",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 38,
+                "verse": "1-31"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 39:1-23",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 39,
+                "verse": "1-23"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "id": 6,
+    "title": "Genesis 24–27",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Genesis 24:49-67",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 24,
+                "verse": "49-67"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 25:1-34",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 25,
+                "verse": "1-34"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 26:1-35",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 26,
+                "verse": "1-35"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 27:1-40",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 27,
+                "verse": "1-40"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

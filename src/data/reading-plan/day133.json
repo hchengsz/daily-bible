@@ -1,0 +1,95 @@
+[
+  {
+    "id": 133,
+    "title": "Ecclesiastes 7–2",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Ecclesiastes 7:12-29",
+            "references": [
+              {
+                "book": "Ecclesiastes",
+                "chapter": 7,
+                "verse": "12-29"
+              }
+            ]
+          },
+          {
+            "title": "Ecclesiastes 8:1-17",
+            "references": [
+              {
+                "book": "Ecclesiastes",
+                "chapter": 8,
+                "verse": "1-17"
+              }
+            ]
+          },
+          {
+            "title": "Ecclesiastes 9:1-18",
+            "references": [
+              {
+                "book": "Ecclesiastes",
+                "chapter": 9,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "Ecclesiastes 10:1-20",
+            "references": [
+              {
+                "book": "Ecclesiastes",
+                "chapter": 10,
+                "verse": "1-20"
+              }
+            ]
+          },
+          {
+            "title": "Ecclesiastes 11:1-10",
+            "references": [
+              {
+                "book": "Ecclesiastes",
+                "chapter": 11,
+                "verse": "1-10"
+              }
+            ]
+          },
+          {
+            "title": "Ecclesiastes 12:1-14",
+            "references": [
+              {
+                "book": "Ecclesiastes",
+                "chapter": 12,
+                "verse": "1-14"
+              }
+            ]
+          },
+          {
+            "title": "Song of Songs 1:1-17",
+            "references": [
+              {
+                "book": "Song of Songs",
+                "chapter": 1,
+                "verse": "1-17"
+              }
+            ]
+          },
+          {
+            "title": "Song of Songs 2:1-14",
+            "references": [
+              {
+                "book": "Song of Songs",
+                "chapter": 2,
+                "verse": "1-14"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

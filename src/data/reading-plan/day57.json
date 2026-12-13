@@ -1,0 +1,75 @@
+[
+  {
+    "id": 57,
+    "title": "Ruth 2–3",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Ruth 2:19-23",
+            "references": [
+              {
+                "book": "Ruth",
+                "chapter": 2,
+                "verse": "19-23"
+              }
+            ]
+          },
+          {
+            "title": "Ruth 3:1-18",
+            "references": [
+              {
+                "book": "Ruth",
+                "chapter": 3,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "Ruth 4:1-22",
+            "references": [
+              {
+                "book": "Ruth",
+                "chapter": 4,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 1:1-28",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 1,
+                "verse": "1-28"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 2:1-36",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 2,
+                "verse": "1-36"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 3:1-19",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 3,
+                "verse": "1-19"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,85 @@
+[
+  {
+    "id": 3,
+    "title": "Genesis 10–16",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Genesis 10:22-32",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 10,
+                "verse": "22-32"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 11:1-32",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 11,
+                "verse": "1-32"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 12:1-20",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 12,
+                "verse": "1-20"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 13:1-18",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 13,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 14:1-24",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 14,
+                "verse": "1-24"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 15:1-21",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 15,
+                "verse": "1-21"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 16:1-2",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 16,
+                "verse": "1-2"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

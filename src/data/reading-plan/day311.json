@@ -1,0 +1,55 @@
+[
+  {
+    "id": 311,
+    "title": "Mark 6–9",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Mark 6:40-56",
+            "references": [
+              {
+                "book": "Mark",
+                "chapter": 6,
+                "verse": "40-56"
+              }
+            ]
+          },
+          {
+            "title": "Mark 7:1-37",
+            "references": [
+              {
+                "book": "Mark",
+                "chapter": 7,
+                "verse": "1-37"
+              }
+            ]
+          },
+          {
+            "title": "Mark 8:1-38",
+            "references": [
+              {
+                "book": "Mark",
+                "chapter": 8,
+                "verse": "1-38"
+              }
+            ]
+          },
+          {
+            "title": "Mark 9:1-36",
+            "references": [
+              {
+                "book": "Mark",
+                "chapter": 9,
+                "verse": "1-36"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

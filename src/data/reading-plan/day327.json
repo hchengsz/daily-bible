@@ -1,0 +1,45 @@
+[
+  {
+    "id": 327,
+    "title": "John 11–13",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "John 11:13-57",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 11,
+                "verse": "13-57"
+              }
+            ]
+          },
+          {
+            "title": "John 12:1-50",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 12,
+                "verse": "1-50"
+              }
+            ]
+          },
+          {
+            "title": "John 13:1-33",
+            "references": [
+              {
+                "book": "John",
+                "chapter": 13,
+                "verse": "1-33"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

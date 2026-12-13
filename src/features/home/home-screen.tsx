@@ -24,8 +24,6 @@ import {
 import { useAppearanceStore } from "../settings/appearance-store";
 import { SettingsMenu } from "../settings/settings-menu";
 import { useReadingKeepAwake } from "../reading/use-reading-keep-awake";
-import { useTraditionStore } from "../settings/tradition-store";
-import { getConfessionDayForDate } from "../catechism/confession-data";
 import { useVocabularyNotebookStore } from "../vocabulary/vocabulary-notebook-store";
 
 type TodoItemProps = {
@@ -173,10 +171,8 @@ function TodoItem({
 }
 
 export default function HomeScreen() {
-  const tradition = useTraditionStore(state => state.tradition);
-  const isProtestant = tradition === "protestant";
-  const hasFormation = tradition !== "exploring";
-  const formationTask = isProtestant ? "confession" : "catechism";
+  const hasFormation = true;
+  const formationTask = "catechism" as const;
   const currentDate = useMemo(() => new Date(), []);
   const dateKey = getDateKey(currentDate);
   const readingDay = useMemo(
@@ -188,8 +184,8 @@ export default function HomeScreen() {
     [readingDay],
   );
   const catechismDay = useMemo(
-    () => isProtestant ? getConfessionDayForDate(currentDate) : getCatechismDayForDate(currentDate),
-    [currentDate, isProtestant],
+    () => getCatechismDayForDate(currentDate),
+    [currentDate],
   );
   const catechismReference =
     catechismDay.startNumber === catechismDay.endNumber
@@ -227,15 +223,15 @@ export default function HomeScreen() {
       language: /[\u3400-\u9fff]/.test(text) ? "zh-CN" as const : "en-US" as const,
       text,
     }));
-    const catechismChunks = (isProtestant ? catechismDay.entries.map(entry => entry.text) : buildCatechismAloudChunks(catechismDay.entries)).map(
+    const catechismChunks = buildCatechismAloudChunks(catechismDay.entries).map(
       (text) => ({
-        language: isProtestant ? "en-US" as const : "zh-CN" as const,
+        language: "zh-CN" as const,
         text,
       }),
     );
 
     return hasFormation ? [...readingChunks, ...catechismChunks] : readingChunks;
-  }, [catechismDay.entries, readingDay, bibleVersion, isProtestant, hasFormation]);
+  }, [catechismDay.entries, readingDay, bibleVersion, hasFormation]);
   const estimatedReadingMinutes = useMemo(
     () => getEstimatedReadingMinutes(readAllChunks),
     [readAllChunks],
@@ -248,7 +244,6 @@ export default function HomeScreen() {
   }, []);
 
   useEffect(() => () => stopReadAll(), [stopReadAll]);
-  useEffect(() => { stopReadAll(); }, [tradition, stopReadAll]);
 
   const speakReadAllChunk = useCallback(
     function speakReadAllChunk(index: number, runId: number) {
@@ -378,8 +373,8 @@ export default function HomeScreen() {
             .map((entry) => entry.text)
             .join(" ")}
           href="/catechism"
-          label={isProtestant ? "Westminster Confession" : "Catechism"}
-          meta={isProtestant ? `WCF ${getConfessionDayForDate(currentDate).reference}` : `CCC ${catechismReference}`}
+          label="Catechism"
+          meta={`CCC ${catechismReference}`}
         />}
 
         <TodoItem

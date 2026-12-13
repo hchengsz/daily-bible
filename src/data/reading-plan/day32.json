@@ -1,0 +1,65 @@
+[
+  {
+    "id": 32,
+    "title": "Numbers 9–13",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Numbers 9:3-23",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 9,
+                "verse": "3-23"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 10:1-36",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 10,
+                "verse": "1-36"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 11:1-35",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 11,
+                "verse": "1-35"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 12:1-16",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 12,
+                "verse": "1-16"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 13:1-20",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 13,
+                "verse": "1-20"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

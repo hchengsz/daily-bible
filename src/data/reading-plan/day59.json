@@ -1,0 +1,65 @@
+[
+  {
+    "id": 59,
+    "title": "1 Samuel 10–14",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "1 Samuel 10:6-27",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 10,
+                "verse": "6-27"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 11:1-15",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 11,
+                "verse": "1-15"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 12:1-25",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 12,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 13:1-23",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 13,
+                "verse": "1-23"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 14:1-43",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 14,
+                "verse": "1-43"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

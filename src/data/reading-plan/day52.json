@@ -1,0 +1,75 @@
+[
+  {
+    "id": 52,
+    "title": "Judges 1–6",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Judges 1:19-36",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 1,
+                "verse": "19-36"
+              }
+            ]
+          },
+          {
+            "title": "Judges 2:1-23",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 2,
+                "verse": "1-23"
+              }
+            ]
+          },
+          {
+            "title": "Judges 3:1-31",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 3,
+                "verse": "1-31"
+              }
+            ]
+          },
+          {
+            "title": "Judges 4:1-24",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 4,
+                "verse": "1-24"
+              }
+            ]
+          },
+          {
+            "title": "Judges 5:1-31",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 5,
+                "verse": "1-31"
+              }
+            ]
+          },
+          {
+            "title": "Judges 6:1",
+            "references": [
+              {
+                "book": "Judges",
+                "chapter": 6,
+                "verse": "1"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

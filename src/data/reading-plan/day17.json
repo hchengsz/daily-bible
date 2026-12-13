@@ -1,0 +1,65 @@
+[
+  {
+    "id": 17,
+    "title": "Exodus 19–23",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Exodus 19:22-25",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 19,
+                "verse": "22-25"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 20:1-26",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 20,
+                "verse": "1-26"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 21:1-36",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 21,
+                "verse": "1-36"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 22:1-31",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 22,
+                "verse": "1-31"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 23:1-31",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 23,
+                "verse": "1-31"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

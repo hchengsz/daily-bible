@@ -1,0 +1,65 @@
+[
+  {
+    "id": 338,
+    "title": "Acts 21–25",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Acts 21:24-40",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 21,
+                "verse": "24-40"
+              }
+            ]
+          },
+          {
+            "title": "Acts 22:1-30",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 22,
+                "verse": "1-30"
+              }
+            ]
+          },
+          {
+            "title": "Acts 23:1-35",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 23,
+                "verse": "1-35"
+              }
+            ]
+          },
+          {
+            "title": "Acts 24:1-27",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 24,
+                "verse": "1-27"
+              }
+            ]
+          },
+          {
+            "title": "Acts 25:1-19",
+            "references": [
+              {
+                "book": "Acts",
+                "chapter": 25,
+                "verse": "1-19"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

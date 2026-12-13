@@ -1,0 +1,75 @@
+[
+  {
+    "id": 351,
+    "title": "Philippians 2–3",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Philippians 2:12-30",
+            "references": [
+              {
+                "book": "Philippians",
+                "chapter": 2,
+                "verse": "12-30"
+              }
+            ]
+          },
+          {
+            "title": "Philippians 3:1-21",
+            "references": [
+              {
+                "book": "Philippians",
+                "chapter": 3,
+                "verse": "1-21"
+              }
+            ]
+          },
+          {
+            "title": "Philippians 4:1-23",
+            "references": [
+              {
+                "book": "Philippians",
+                "chapter": 4,
+                "verse": "1-23"
+              }
+            ]
+          },
+          {
+            "title": "Colossians 1:1-29",
+            "references": [
+              {
+                "book": "Colossians",
+                "chapter": 1,
+                "verse": "1-29"
+              }
+            ]
+          },
+          {
+            "title": "Colossians 2:1-23",
+            "references": [
+              {
+                "book": "Colossians",
+                "chapter": 2,
+                "verse": "1-23"
+              }
+            ]
+          },
+          {
+            "title": "Colossians 3:1-13",
+            "references": [
+              {
+                "book": "Colossians",
+                "chapter": 3,
+                "verse": "1-13"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

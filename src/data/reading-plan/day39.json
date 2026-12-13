@@ -1,0 +1,65 @@
+[
+  {
+    "id": 39,
+    "title": "Numbers 35–3",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Numbers 35:19-34",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 35,
+                "verse": "19-34"
+              }
+            ]
+          },
+          {
+            "title": "Numbers 36:1-13",
+            "references": [
+              {
+                "book": "Numbers",
+                "chapter": 36,
+                "verse": "1-13"
+              }
+            ]
+          },
+          {
+            "title": "Deuteronomy 1:1-46",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 1,
+                "verse": "1-46"
+              }
+            ]
+          },
+          {
+            "title": "Deuteronomy 2:1-37",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 2,
+                "verse": "1-37"
+              }
+            ]
+          },
+          {
+            "title": "Deuteronomy 3:1-16",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 3,
+                "verse": "1-16"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

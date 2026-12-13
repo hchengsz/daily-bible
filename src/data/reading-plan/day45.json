@@ -1,0 +1,65 @@
+[
+  {
+    "id": 45,
+    "title": "Deuteronomy 28–32",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Deuteronomy 28:21-68",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 28,
+                "verse": "21-68"
+              }
+            ]
+          },
+          {
+            "title": "Deuteronomy 29:1-29",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 29,
+                "verse": "1-29"
+              }
+            ]
+          },
+          {
+            "title": "Deuteronomy 30:1-20",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 30,
+                "verse": "1-20"
+              }
+            ]
+          },
+          {
+            "title": "Deuteronomy 31:1-30",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 31,
+                "verse": "1-30"
+              }
+            ]
+          },
+          {
+            "title": "Deuteronomy 32:1",
+            "references": [
+              {
+                "book": "Deuteronomy",
+                "chapter": 32,
+                "verse": "1"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

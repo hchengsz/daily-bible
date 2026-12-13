@@ -1,0 +1,65 @@
+[
+  {
+    "id": 9,
+    "title": "Genesis 35–39",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Genesis 35:13-29",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 35,
+                "verse": "13-29"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 36:1-43",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 36,
+                "verse": "1-43"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 37:1-36",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 37,
+                "verse": "1-36"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 38:1-30",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 38,
+                "verse": "1-30"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 39:1-2",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 39,
+                "verse": "1-2"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

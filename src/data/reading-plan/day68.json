@@ -1,0 +1,65 @@
+[
+  {
+    "id": 68,
+    "title": "2 Samuel 20–24",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "2 Samuel 20:22-26",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 20,
+                "verse": "22-26"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 21:1-22",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 21,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 22:1-51",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 22,
+                "verse": "1-51"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 23:1-39",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 23,
+                "verse": "1-39"
+              }
+            ]
+          },
+          {
+            "title": "2 Samuel 24:1-11",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 24,
+                "verse": "1-11"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

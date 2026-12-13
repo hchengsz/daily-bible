@@ -34,7 +34,7 @@ The Reading tab follows a date-based reading plan. Each day includes a title, re
 
 ### Vocabulary Study
 
-The study mode uses Gemini to identify difficult English words, idioms, and contextual phrases, then adds concise Simplified Chinese explanations directly inside the English passage. This keeps the learning aid close to the verse instead of sending readers to another app.
+The study mode selects longer English words and adds their Google Translate Simplified Chinese equivalents directly inside the English passage.
 
 中文：学习模式会把英文难词和短语标注在原文中，并给出简洁中文释义。
 
@@ -80,8 +80,8 @@ Westminster text provenance and scheduling details: [source notes](src/data/WEST
 - Daily checklist for Scripture and catechism tasks. 中文：每日读经和教理任务清单。
 - Date-based Bible reading plan with section titles and Scripture references. 中文：按日期组织的读经计划。
 - Built-in English Scripture text and lookup helpers. 中文：内置英文圣经文本。
-- AI Chinese translation through Gemini. 中文：通过 Gemini 生成中文译文。
-- Gemini-powered vocabulary annotations for Chinese-speaking English Bible readers. 中文：Gemini 辅助英文难词中文注释。
+- Scripture and catechism translation through Google Cloud Translation. 中文：通过 Google Cloud Translation 翻译经文和教理。
+- Google Translate vocabulary annotations for Chinese-speaking English Bible readers. 中文：通过谷歌翻译为英文词汇添加中文注释。
 - Text-to-speech playback with passage navigation and speed controls. 中文：支持朗读、跳段和语速调整。
 - Local progress storage for completed daily tasks. 中文：本地保存每日完成进度。
 - A balanced 365-day Simplified Chinese Catechism plan covering CCC 1-2865 in order. Short entries are grouped together so each day has a similar reading length. 中文：将 2865 条简体中文《天主教教理》按字数均衡分配到 365 天。
@@ -96,7 +96,7 @@ Westminster text provenance and scheduling details: [source notes](src/data/WEST
 - Zustand
 - Expo Speech
 - Expo SQLite
-- Gemini API
+- Google Cloud Translation API
 - Undici for server-side proxy support
 
 ## Getting Started
@@ -119,7 +119,7 @@ Start Expo:
 npm run start
 ```
 
-If your network requires a local proxy or VPN proxy for Google/Gemini services, set `DEV_PROXY_URL` in `.env` and start with:
+If your network requires a local proxy or VPN proxy for Google services, set `DEV_PROXY_URL` in `.env` and start with:
 
 ```bash
 npm run start:proxy
@@ -134,32 +134,22 @@ npx tsc --noEmit
 
 ## Environment Variables
 
-### Personal API keys
-
-Open **API 设置 · 翻译与 AI** on the Today screen and enter a Gemini API key for AI translation and vocabulary analysis. Save applies the setting; Gemini validates the key on the first request. Clear the field and save to remove the personal key.
-
-Native apps store keys with Expo SecureStore. Web keeps them in memory until refresh. Requests pass the relevant key through the app backend to the provider, bypassing the shared response cache. Personal keys take precedence over server environment keys and enable their service even when `EXPO_PUBLIC_AI_FEATURES_ENABLED=false`; without personal keys, existing server configuration still applies. Native releases need a new build for SecureStore and Expo UI, and the backend must be updated to accept the key headers. Production API origins must use HTTPS.
-
-Run `node --test scripts/test-api-keys.cjs` for mocked credential routing, cache isolation, and storage failure tests (no paid API calls).
-
-AI translation and vocabulary analysis require a Gemini API credential. The core reading, catechism, and progress features can still run without this key, but AI features will show configuration errors until it is set.
-
-中文：翻译和词汇分析需要外部 API Key；基础读经、教理和进度功能不依赖这些 Key。
+Configure the Google Cloud Translation API key on the backend. Translation uses `GOOGLE_TRANSLATE_TARGET_LANGUAGE` (defaults to `zh-CN`); keep the key server-side and never expose it through an `EXPO_PUBLIC_` variable.
 
 ```env
-EXPO_PUBLIC_API_ORIGIN=
+EXPO_PUBLIC_TRANSLATE_API_ORIGIN=
+GOOGLE_TRANSLATE_API_KEY=
+GOOGLE_TRANSLATE_BASE_URL=https://translation.googleapis.com/language/translate/v2
+GOOGLE_TRANSLATE_TARGET_LANGUAGE=zh-CN
 DEV_PROXY_URL=
-GEMINI_API_KEY=
-GEMINI_VOCAB_MODEL=gemini-3.5-flash
-GEMINI_API_BASE_URL=https://generativelanguage.googleapis.com/v1beta/interactions
 ```
 
 ## Project Structure
 
 - `app/`: Expo Router routes and API routes.
 - `app/(tabs)/`: Today, Reading, and Catechism tabs.
-- `app/api/ai-translate+api.ts`: Gemini AI translation route.
-- `app/api/vocabulary+api.ts`: Gemini vocabulary analysis route.
+- `app/api/ai-translate+api.ts`: Google Cloud Translation route.
+- `app/api/vocabulary+api.ts`: Google Translate vocabulary annotations.
 - `src/features/home/`: Today checklist experience.
 - `src/features/reading/`: Daily reading screen, date plan logic, translation, vocabulary, and audio playback.
 - `src/features/catechism/`: Daily Catechism reader and date mapping.

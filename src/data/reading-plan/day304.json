@@ -1,0 +1,45 @@
+[
+  {
+    "id": 304,
+    "title": "Matthew 13–15",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Matthew 13:6-58",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 13,
+                "verse": "6-58"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 14:1-36",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 14,
+                "verse": "1-36"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 15:1-39",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 15,
+                "verse": "1-39"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

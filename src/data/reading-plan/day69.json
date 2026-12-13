@@ -1,0 +1,55 @@
+[
+  {
+    "id": 69,
+    "title": "2 Samuel 24–3",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "2 Samuel 24:12-25",
+            "references": [
+              {
+                "book": "2 Samuel",
+                "chapter": 24,
+                "verse": "12-25"
+              }
+            ]
+          },
+          {
+            "title": "1 Kings 1:1-53",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 1,
+                "verse": "1-53"
+              }
+            ]
+          },
+          {
+            "title": "1 Kings 2:1-46",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 2,
+                "verse": "1-46"
+              }
+            ]
+          },
+          {
+            "title": "1 Kings 3:1-15",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 3,
+                "verse": "1-15"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

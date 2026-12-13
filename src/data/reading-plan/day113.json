@@ -1,0 +1,85 @@
+[
+  {
+    "id": 113,
+    "title": "Psalms 65–71",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Psalms 65:10-13",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 65,
+                "verse": "10-13"
+              }
+            ]
+          },
+          {
+            "title": "Psalms 66:1-20",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 66,
+                "verse": "1-20"
+              }
+            ]
+          },
+          {
+            "title": "Psalms 67:1-7",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 67,
+                "verse": "1-7"
+              }
+            ]
+          },
+          {
+            "title": "Psalms 68:1-35",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 68,
+                "verse": "1-35"
+              }
+            ]
+          },
+          {
+            "title": "Psalms 69:1-36",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 69,
+                "verse": "1-36"
+              }
+            ]
+          },
+          {
+            "title": "Psalms 70:1-5",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 70,
+                "verse": "1-5"
+              }
+            ]
+          },
+          {
+            "title": "Psalms 71:1-21",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 71,
+                "verse": "1-21"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

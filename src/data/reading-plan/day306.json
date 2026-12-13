@@ -1,0 +1,55 @@
+[
+  {
+    "id": 306,
+    "title": "Matthew 20–23",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Matthew 20:9-34",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 20,
+                "verse": "9-34"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 21:1-46",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 21,
+                "verse": "1-46"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 22:1-46",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 22,
+                "verse": "1-46"
+              }
+            ]
+          },
+          {
+            "title": "Matthew 23:1-10",
+            "references": [
+              {
+                "book": "Matthew",
+                "chapter": 23,
+                "verse": "1-10"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

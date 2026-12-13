@@ -1,0 +1,95 @@
+[
+  {
+    "id": 353,
+    "title": "2 Thessalonians 1–5",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "2 Thessalonians 1:10-12",
+            "references": [
+              {
+                "book": "2 Thessalonians",
+                "chapter": 1,
+                "verse": "10-12"
+              }
+            ]
+          },
+          {
+            "title": "2 Thessalonians 2:1-17",
+            "references": [
+              {
+                "book": "2 Thessalonians",
+                "chapter": 2,
+                "verse": "1-17"
+              }
+            ]
+          },
+          {
+            "title": "2 Thessalonians 3:1-18",
+            "references": [
+              {
+                "book": "2 Thessalonians",
+                "chapter": 3,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "1 Timothy 1:1-20",
+            "references": [
+              {
+                "book": "1 Timothy",
+                "chapter": 1,
+                "verse": "1-20"
+              }
+            ]
+          },
+          {
+            "title": "1 Timothy 2:1-15",
+            "references": [
+              {
+                "book": "1 Timothy",
+                "chapter": 2,
+                "verse": "1-15"
+              }
+            ]
+          },
+          {
+            "title": "1 Timothy 3:1-16",
+            "references": [
+              {
+                "book": "1 Timothy",
+                "chapter": 3,
+                "verse": "1-16"
+              }
+            ]
+          },
+          {
+            "title": "1 Timothy 4:1-16",
+            "references": [
+              {
+                "book": "1 Timothy",
+                "chapter": 4,
+                "verse": "1-16"
+              }
+            ]
+          },
+          {
+            "title": "1 Timothy 5:1-23",
+            "references": [
+              {
+                "book": "1 Timothy",
+                "chapter": 5,
+                "verse": "1-23"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "id": 71,
+    "title": "1 Kings 7–10",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "1 Kings 7:26-51",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 7,
+                "verse": "26-51"
+              }
+            ]
+          },
+          {
+            "title": "1 Kings 8:1-66",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 8,
+                "verse": "1-66"
+              }
+            ]
+          },
+          {
+            "title": "1 Kings 9:1-28",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 9,
+                "verse": "1-28"
+              }
+            ]
+          },
+          {
+            "title": "1 Kings 10:1-8",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 10,
+                "verse": "1-8"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

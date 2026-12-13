@@ -1,0 +1,65 @@
+[
+  {
+    "id": 7,
+    "title": "Genesis 27–31",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Genesis 27:41-46",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 27,
+                "verse": "41-46"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 28:1-22",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 28,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 29:1-35",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 29,
+                "verse": "1-35"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 30:1-43",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 30,
+                "verse": "1-43"
+              }
+            ]
+          },
+          {
+            "title": "Genesis 31:1-22",
+            "references": [
+              {
+                "book": "Genesis",
+                "chapter": 31,
+                "verse": "1-22"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "id": 70,
+    "title": "1 Kings 3–7",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "1 Kings 3:16-28",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 3,
+                "verse": "16-28"
+              }
+            ]
+          },
+          {
+            "title": "1 Kings 4:1-34",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 4,
+                "verse": "1-34"
+              }
+            ]
+          },
+          {
+            "title": "1 Kings 5:1-18",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 5,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "1 Kings 6:1-38",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 6,
+                "verse": "1-38"
+              }
+            ]
+          },
+          {
+            "title": "1 Kings 7:1-25",
+            "references": [
+              {
+                "book": "1 Kings",
+                "chapter": 7,
+                "verse": "1-25"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

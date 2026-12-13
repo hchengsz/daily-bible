@@ -1,0 +1,85 @@
+[
+  {
+    "id": 346,
+    "title": "1 Corinthians 15–5",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "1 Corinthians 15:45-58",
+            "references": [
+              {
+                "book": "1 Corinthians",
+                "chapter": 15,
+                "verse": "45-58"
+              }
+            ]
+          },
+          {
+            "title": "1 Corinthians 16:1-24",
+            "references": [
+              {
+                "book": "1 Corinthians",
+                "chapter": 16,
+                "verse": "1-24"
+              }
+            ]
+          },
+          {
+            "title": "2 Corinthians 1:1-24",
+            "references": [
+              {
+                "book": "2 Corinthians",
+                "chapter": 1,
+                "verse": "1-24"
+              }
+            ]
+          },
+          {
+            "title": "2 Corinthians 2:1-17",
+            "references": [
+              {
+                "book": "2 Corinthians",
+                "chapter": 2,
+                "verse": "1-17"
+              }
+            ]
+          },
+          {
+            "title": "2 Corinthians 3:1-18",
+            "references": [
+              {
+                "book": "2 Corinthians",
+                "chapter": 3,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "2 Corinthians 4:1-18",
+            "references": [
+              {
+                "book": "2 Corinthians",
+                "chapter": 4,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "2 Corinthians 5:1-13",
+            "references": [
+              {
+                "book": "2 Corinthians",
+                "chapter": 5,
+                "verse": "1-13"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

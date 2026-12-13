@@ -1,0 +1,75 @@
+[
+  {
+    "id": 13,
+    "title": "Exodus 1–6",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Exodus 1:4-22",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 1,
+                "verse": "4-22"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 2:1-25",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 2,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 3:1-22",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 3,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 4:1-31",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 4,
+                "verse": "1-31"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 5:1-23",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 5,
+                "verse": "1-23"
+              }
+            ]
+          },
+          {
+            "title": "Exodus 6:1-8",
+            "references": [
+              {
+                "book": "Exodus",
+                "chapter": 6,
+                "verse": "1-8"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

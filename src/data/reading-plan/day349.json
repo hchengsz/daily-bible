@@ -1,0 +1,85 @@
+[
+  {
+    "id": 349,
+    "title": "Galatians 4–4",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Galatians 4:16-31",
+            "references": [
+              {
+                "book": "Galatians",
+                "chapter": 4,
+                "verse": "16-31"
+              }
+            ]
+          },
+          {
+            "title": "Galatians 5:1-26",
+            "references": [
+              {
+                "book": "Galatians",
+                "chapter": 5,
+                "verse": "1-26"
+              }
+            ]
+          },
+          {
+            "title": "Galatians 6:1-18",
+            "references": [
+              {
+                "book": "Galatians",
+                "chapter": 6,
+                "verse": "1-18"
+              }
+            ]
+          },
+          {
+            "title": "Ephesians 1:1-23",
+            "references": [
+              {
+                "book": "Ephesians",
+                "chapter": 1,
+                "verse": "1-23"
+              }
+            ]
+          },
+          {
+            "title": "Ephesians 2:1-22",
+            "references": [
+              {
+                "book": "Ephesians",
+                "chapter": 2,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "Ephesians 3:1-21",
+            "references": [
+              {
+                "book": "Ephesians",
+                "chapter": 3,
+                "verse": "1-21"
+              }
+            ]
+          },
+          {
+            "title": "Ephesians 4:1-2",
+            "references": [
+              {
+                "book": "Ephesians",
+                "chapter": 4,
+                "verse": "1-2"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

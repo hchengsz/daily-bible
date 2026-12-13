@@ -1,0 +1,75 @@
+[
+  {
+    "id": 62,
+    "title": "1 Samuel 22–27",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "1 Samuel 22:21-23",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 22,
+                "verse": "21-23"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 23:1-29",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 23,
+                "verse": "1-29"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 24:1-22",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 24,
+                "verse": "1-22"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 25:1-44",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 25,
+                "verse": "1-44"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 26:1-25",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 26,
+                "verse": "1-25"
+              }
+            ]
+          },
+          {
+            "title": "1 Samuel 27:1-5",
+            "references": [
+              {
+                "book": "1 Samuel",
+                "chapter": 27,
+                "verse": "1-5"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

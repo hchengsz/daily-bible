@@ -95,7 +95,7 @@ const AI_TRANSLATE_PATH = "/api/ai-translate";
 const HEADER_EXPANDED_HEIGHT = 112;
 const HEADER_COMPACT_HEIGHT = 80;
 const HEADER_COLLAPSE_DISTANCE = 72;
-const API_ORIGIN = (process.env.EXPO_PUBLIC_API_ORIGIN ?? "").replace(/\/$/, "");
+const API_ORIGIN = (process.env.EXPO_PUBLIC_TRANSLATE_API_ORIGIN ?? process.env.EXPO_PUBLIC_API_ORIGIN ?? "").replace(/\/$/, "");
 const AI_TRANSLATE_ENDPOINT = API_ORIGIN
   ? `${API_ORIGIN}${AI_TRANSLATE_PATH}`
   : AI_TRANSLATE_PATH;
@@ -1085,7 +1085,7 @@ export default function ReadingScreen() {
 
   const handleTranslate = async () => {
     if (isCuv) {
-      setTranslationError("CUV is already in Chinese. Switch to NIV to use AI translation.");
+      setTranslationError("CUV is already in Chinese. Switch to NIV to use Google Translate.");
       return;
     }
     if (translationControllerRef.current) return;
@@ -1515,7 +1515,7 @@ export default function ReadingScreen() {
           </Text>}
         </View>
         {!isCuv && isTranslated && (
-          <Text style={{ color: colors.label, fontSize: 12, marginTop: 6 }}>AI translation · Catholic terminology · For reading reference</Text>
+          <Text style={{ color: colors.label, fontSize: 12, marginTop: 6 }}>Google Translate · For reading reference</Text>
         )}
 
         {!!dayIntroduction.trim() && (

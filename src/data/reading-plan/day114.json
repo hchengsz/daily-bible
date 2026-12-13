@@ -1,0 +1,95 @@
+[
+  {
+    "id": 114,
+    "title": "Psalms 71–78",
+    "introduction": "",
+    "sections": [
+      {
+        "title": "Scripture Reading",
+        "introduction": "",
+        "paragraphs": [
+          {
+            "title": "Psalms 71:22-24",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 71,
+                "verse": "22-24"
+              }
+            ]
+          },
+          {
+            "title": "Psalms 72:1-20",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 72,
+                "verse": "1-20"
+              }
+            ]
+          },
+          {
+            "title": "Psalms 73:1-28",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 73,
+                "verse": "1-28"
+              }
+            ]
+          },
+          {
+            "title": "Psalms 74:1-23",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 74,
+                "verse": "1-23"
+              }
+            ]
+          },
+          {
+            "title": "Psalms 75:1-10",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 75,
+                "verse": "1-10"
+              }
+            ]
+          },
+          {
+            "title": "Psalms 76:1-12",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 76,
+                "verse": "1-12"
+              }
+            ]
+          },
+          {
+            "title": "Psalms 77:1-20",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 77,
+                "verse": "1-20"
+              }
+            ]
+          },
+          {
+            "title": "Psalms 78:2-13",
+            "references": [
+              {
+                "book": "Psalms",
+                "chapter": 78,
+                "verse": "2-13"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
