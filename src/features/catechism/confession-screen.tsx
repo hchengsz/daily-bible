@@ -4,7 +4,7 @@ import { Linking, ScrollView, Text, View } from "react-native";
 import * as Speech from "expo-speech";
 import { useReadingKeepAwake } from "../reading/use-reading-keep-awake";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { useAppearanceStore } from "../settings/appearance-store";
+import { useAppearanceStore } from "../appearance/appearance-store";
 import { addDays, formatDate, getDateKey } from "../reading/reading-plan-utils";
 import { useDailyProgressStore, useTaskCompletion } from "../progress/daily-progress-store";
 import { getConfessionDayForDate } from "./confession-data";

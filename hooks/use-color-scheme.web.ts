@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from 'react';
 import { useColorScheme as useRNColorScheme } from 'react-native';
-import { useAppearanceStore } from '@/src/features/settings/appearance-store';
+import { useAppearanceStore } from '@/src/features/appearance/appearance-store';
 
 /**
  * To support static rendering, this value needs to be re-calculated on the client side for web

@@ -7,11 +7,17 @@ export const POST = withResponseCache("google-translate", handlePost);
 
 async function handlePost(request: Request) {
   let chunks: Chunk[];
+  let source = "en";
+  let target = process.env.GOOGLE_TRANSLATE_TARGET_LANGUAGE || "zh-CN";
   try {
     const body = await request.json();
     if (!Array.isArray(body?.chunks) || body.chunks.some((c: Chunk) =>
       !c || typeof c.id !== "string" || !c.id.trim() || typeof c.text !== "string" || !c.text.trim()
     )) throw new Error();
+    if (body.source !== undefined || body.target !== undefined) {
+      if (body.source !== "zh-CN" || body.target !== "en") throw new Error();
+      source = body.source; target = body.target;
+    }
     chunks = body.chunks;
     if (new Set(chunks.map(c => c.id)).size !== chunks.length) throw new Error();
   } catch {
@@ -45,7 +51,7 @@ async function handlePost(request: Request) {
       const init: RequestInit & { dispatcher?: ProxyAgent } = {
         method: "POST", dispatcher, signal: controller.signal,
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ q: batch.map(c => c.text), source: "en", target: process.env.GOOGLE_TRANSLATE_TARGET_LANGUAGE || "zh-CN", format: "text" }),
+        body: JSON.stringify({ q: batch.map(c => c.text), source, target, format: "text" }),
       };
       const response = await fetch(url, init);
       const payload = await response.json().catch(() => null);

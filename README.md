@@ -70,12 +70,10 @@ The Catechism tab presents a balanced daily section from the Simplified Chinese 
 
 ## Features
 
-- Successful AI passage and sentence translations are saved on-device. Tap translation again after reopening the app to reuse saved text offline, without an API key or another AI request. Only missing source passages are sent for translation; changing the source or translation scope avoids reusing unrelated text. Failed responses are never cached. Uninstalling the app or clearing its data removes these local translations. Storage failures keep generated text in memory and show a warning; reopening the translation retries saving. Tests: `node --test scripts/test-translation-cache.cjs`.
+- Successful Google Translate passage and sentence translations are saved on-device. Tap translation again after reopening the app to reuse saved text offline, without another translation request. Only missing source passages are sent for translation; changing the source or translation scope avoids reusing unrelated text. Failed responses are never cached. Uninstalling the app or clearing its data removes these local translations. Storage failures keep generated text in memory and show a warning; reopening the translation retries saving. Tests: `node --test scripts/test-translation-cache.cjs`.
 
-- First-launch choice of Catholic or Protestant reading tradition, editable in the Today screen's 信仰与阅读设置. Catholic readers retain the existing catechism plan; Protestant readers receive the offline English Westminster Confession (33 chapters, 172 sections), one section per day on a repeating annual plan. Bible content is currently shared. Each tradition has separate formation-reading completion records.
-- The status bar follows the in-app appearance setting: white time and system icons in night mode, dark icons in day mode.
+- The status bar follows the in-app appearance switch: white time and system icons in night mode, dark icons in day mode.
 
-Westminster text provenance and scheduling details: [source notes](src/data/WESTMINSTER-SOURCE.md). Run `node --test scripts/test-tradition.cjs` to check preference persistence, failure recovery, progress separation and content coverage.
 
 - Daily checklist for Scripture and catechism tasks. 中文：每日读经和教理任务清单。
 - Date-based Bible reading plan with section titles and Scripture references. 中文：按日期组织的读经计划。
@@ -83,6 +81,7 @@ Westminster text provenance and scheduling details: [source notes](src/data/WEST
 - Scripture and catechism translation through Google Cloud Translation. 中文：通过 Google Cloud Translation 翻译经文和教理。
 - Google Translate vocabulary annotations for Chinese-speaking English Bible readers. 中文：通过谷歌翻译为英文词汇添加中文注释。
 - Text-to-speech playback with passage navigation and speed controls. 中文：支持朗读、跳段和语速调整。
+- Reading and catechism calendars show completion by date and open past readings for catch-up. 中文：读经和教理日历显示每日完成情况，可进入过去的日期补读。
 - Local progress storage for completed daily tasks. 中文：本地保存每日完成进度。
 - A balanced 365-day Simplified Chinese Catechism plan covering CCC 1-2865 in order. Short entries are grouped together so each day has a similar reading length. 中文：将 2865 条简体中文《天主教教理》按字数均衡分配到 365 天。
 - Light and dark reading modes. 中文：支持浅色和深色模式。
@@ -148,7 +147,7 @@ DEV_PROXY_URL=
 
 - `app/`: Expo Router routes and API routes.
 - `app/(tabs)/`: Today, Reading, and Catechism tabs.
-- `app/api/ai-translate+api.ts`: Google Cloud Translation route.
+- `app/api/google-translate+api.ts`: Google Cloud Translation route.
 - `app/api/vocabulary+api.ts`: Google Translate vocabulary annotations.
 - `src/features/home/`: Today checklist experience.
 - `src/features/reading/`: Daily reading screen, date plan logic, translation, vocabulary, and audio playback.

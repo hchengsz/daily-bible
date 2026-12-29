@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 
-// Only the server imports this module. The private bucket contains AI results,
+// Only the server imports this module. The private bucket contains translation results,
 // never credentials or user reading progress.
 export function withResponseCache(name: string, handler: (request: Request) => Promise<Response>) {
   const pending = new Map<string, Promise<Response>>();

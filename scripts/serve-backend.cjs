@@ -3,7 +3,7 @@ const http = require('node:http');
 const path = require('node:path');
 const { createRequestHandler } = require('expo-server/adapter/http');
 const handler = createRequestHandler({ build: path.resolve(__dirname, '../dist/server') });
-const allowed = new Set(['/api/ai-translate', '/api/vocabulary']);
+const allowed = new Set(['/api/google-translate', '/api/vocabulary']);
 let windowStart = Date.now();
 let requests = 0;
 let active = 0;
@@ -28,7 +28,7 @@ const server = http.createServer(async (req, res) => {
   // Small shared beta service: bound upstream concurrency and hourly traffic.
   if (active >= 3 || requests >= 120) {
     res.setHeader('Retry-After', '60');
-    return fail(429, 'AI service is busy. Please try again later.');
+    return fail(429, 'Translation service is busy. Please try again later.');
   }
   requests++;
   active++;

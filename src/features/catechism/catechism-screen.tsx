@@ -3,7 +3,7 @@ import { BlurView } from "expo-blur";
 import * as Speech from "expo-speech";
 import { useReadingKeepAwake } from "../reading/use-reading-keep-awake";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { getApiKeyHeaders, useApiKeyStore } from "../settings/api-key-store";
+import { ProgressCalendar } from "../progress/progress-calendar";
 import { translateWithLocalCache, useTranslationCacheStatus } from "../reading/translation-cache";
 import { Platform, Pressable, Text, View, type ScrollView } from "react-native";
 import Animated, {
@@ -25,7 +25,7 @@ import {
   addDays,
   getDateKey,
 } from "../reading/reading-plan-utils";
-import { useAppearanceStore } from "../settings/appearance-store";
+import { useAppearanceStore } from "../appearance/appearance-store";
 import { getCatechismDayForDate } from "./catechism-data";
 
 const FONT = 20;
@@ -36,12 +36,12 @@ const SPEECH_RATE_STEP = 0.1;
 const HEADER_EXPANDED_HEIGHT = 112;
 const HEADER_COMPACT_HEIGHT = 80;
 const HEADER_COLLAPSE_DISTANCE = 72;
-const AI_TRANSLATE_PATH = "/api/ai-translate";
+const GOOGLE_TRANSLATE_PATH = "/api/google-translate";
 const API_ORIGIN = (process.env.EXPO_PUBLIC_TRANSLATE_API_ORIGIN ?? process.env.EXPO_PUBLIC_API_ORIGIN ?? "").replace(/\/$/, "");
-const AI_TRANSLATE_ENDPOINT = API_ORIGIN ? `${API_ORIGIN}${AI_TRANSLATE_PATH}` : AI_TRANSLATE_PATH;
+const GOOGLE_TRANSLATE_ENDPOINT = API_ORIGIN ? `${API_ORIGIN}${GOOGLE_TRANSLATE_PATH}` : GOOGLE_TRANSLATE_PATH;
 const HEADER_MONTH_FORMATTER = new Intl.DateTimeFormat("en-US", {
   day: "2-digit",
-  month: "long",
+  month: "short",
 });
 const PLAYER_BLUR_METHOD = Platform.select({
   android: "dimezisBlurView" as const,
@@ -94,7 +94,7 @@ const parseTranslationResponse = async (
     if (response.status === 404) {
       return {
         error:
-          "AI translation route was not found. Restart the Expo dev server and try again.",
+          "Google Translate route was not found. Restart the Expo dev server and try again.",
       };
     }
 
@@ -104,14 +104,17 @@ const parseTranslationResponse = async (
 
 const translateChunks = async (
   chunks: TranslationChunk[],
+  signal?: AbortSignal,
 ): Promise<TranslationMap> => {
-  return translateWithLocalCache("catechism-ai-v1", chunks, async (missing) => {
-  const keyHeaders = await getApiKeyHeaders();
-  const response = await fetch(AI_TRANSLATE_ENDPOINT, {
+  return translateWithLocalCache("catechism-google-zh-en-v2", chunks, async (missing) => {
+  const response = await fetch(GOOGLE_TRANSLATE_ENDPOINT, {
     method: "POST",
-    headers: { "Content-Type": "application/json", ...keyHeaders },
+    signal,
+    headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
       chunks: missing,
+      source: "zh-CN",
+      target: "en",
     }),
   });
   const data = await parseTranslationResponse(response);
@@ -126,7 +129,7 @@ const translateChunks = async (
       translation.text,
     ]),
   );
-  });
+  }, signal);
 };
 
 const clampSpeechRate = (rate: number) =>
@@ -207,7 +210,6 @@ const getCompletionMessage = (isSelectedToday: boolean) =>
 
 export default function CatechismScreen() {
   const cacheWarning = useTranslationCacheStatus(state => state.warning);
-  const apiKeyRevision = useApiKeyStore(state => state.revision);
   const currentDate = useMemo(() => new Date(), []);
   const [selectedDate, setSelectedDate] = useState(currentDate);
   const scrollViewRef = useRef<ScrollView>(null);
@@ -245,6 +247,7 @@ export default function CatechismScreen() {
   const [isTranslated, setIsTranslated] = useState(false);
   const [isTranslating, setIsTranslating] = useState(false);
   const [translationError, setTranslationError] = useState<string | null>(null);
+  const translationControllerRef = useRef<AbortController | null>(null);
   const [isPlayerVisible, setIsPlayerVisible] = useState(false);
   const [playbackStatus, setPlaybackStatus] = useState<PlaybackStatus>("idle");
   useReadingKeepAwake(playbackStatus === "playing");
@@ -274,6 +277,7 @@ export default function CatechismScreen() {
 
   useEffect(
     () => () => {
+      translationControllerRef.current?.abort();
       playbackRunRef.current += 1;
       Speech.stop();
     },
@@ -292,13 +296,15 @@ export default function CatechismScreen() {
 
   useEffect(() => {
     stopSpeechPlayback();
+    translationControllerRef.current?.abort();
+    translationControllerRef.current = null;
     setTranslations({});
     setIsTranslated(false);
     setIsTranslating(false);
     setTranslationError(null);
     scrollViewRef.current?.scrollTo({ y: 0, animated: false });
     scrollY.set(0);
-  }, [scrollY, selectedDateKey, stopSpeechPlayback, apiKeyRevision]);
+  }, [scrollY, selectedDateKey, stopSpeechPlayback]);
 
   const handlePreviousDay = () => {
     if (canGoPreviousDay) {
@@ -520,6 +526,7 @@ export default function CatechismScreen() {
   };
 
   const handleTranslate = async () => {
+    if (translationControllerRef.current) return;
     if (isTranslated) {
       setIsTranslated(false);
       stopSpeechPlayback();
@@ -529,20 +536,25 @@ export default function CatechismScreen() {
     setIsTranslating(true);
     setTranslationError(null);
 
+    const controller = new AbortController();
+    translationControllerRef.current = controller;
     try {
-      const translatedChunks = await translateChunks(translationChunks);
-      if (apiKeyRevision !== useApiKeyStore.getState().revision) return;
+      const translatedChunks = await translateChunks(translationChunks, controller.signal);
+      if (controller.signal.aborted) return;
 
       setTranslations(translatedChunks);
       setIsTranslated(true);
       stopSpeechPlayback();
     } catch (error) {
-      if (apiKeyRevision !== useApiKeyStore.getState().revision) return;
+      if (controller.signal.aborted) return;
       setTranslationError(
         error instanceof Error ? error.message : "Translation failed.",
       );
     } finally {
-      if (apiKeyRevision === useApiKeyStore.getState().revision) setIsTranslating(false);
+      if (translationControllerRef.current === controller) {
+        translationControllerRef.current = null;
+        setIsTranslating(false);
+      }
     }
   };
 
@@ -610,26 +622,7 @@ export default function CatechismScreen() {
               />
             </Pressable>
 
-            <View
-              style={{
-                alignItems: "center",
-                backgroundColor: colors.chip,
-                height: 31,
-                justifyContent: "center",
-                marginHorizontal: 2,
-                minWidth: 108,
-              }}
-            >
-              <Text
-                style={{
-                  color: colors.text,
-                  fontSize: 15,
-                  fontWeight: "500",
-                }}
-              >
-                {dateString}
-              </Text>
-            </View>
+            <ProgressCalendar date={selectedDate} dark={darkModeEnabled} task="catechism" onSelect={setSelectedDate} />
 
             <Pressable
               accessibilityLabel="View next catechism reading"

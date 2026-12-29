@@ -102,12 +102,17 @@ export const addDays = (date: Date, amount: number) =>
   new Date(date.getFullYear(), date.getMonth(), date.getDate() + amount);
 
 export const formatDate = (date: Date) =>
-  `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(
-    date.getDate(),
-  ).padStart(2, "0")}`;
+  new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric" }).format(date);
+
+const getReadingPlanDayNumber = (date: Date) => {
+  const day = getDayOfYear(date);
+  const year = date.getFullYear();
+  const leap = new Date(year, 1, 29).getMonth() === 1;
+  return leap && date.getMonth() >= 1 && day >= 60 ? day - 1 : day;
+};
 
 export const getReadingDayForDate = (date: Date) => {
-  const dayOfYear = getDayOfYear(date);
+  const dayOfYear = getReadingPlanDayNumber(date);
 
   return (
     readingDays.find((readingDay) => Number(readingDay.id) === dayOfYear) ??
@@ -116,7 +121,7 @@ export const getReadingDayForDate = (date: Date) => {
 };
 
 export const hasReadingDayForDate = (date: Date) => {
-  const dayOfYear = getDayOfYear(date);
+  const dayOfYear = getReadingPlanDayNumber(date);
 
   return readingDays.some((readingDay) => Number(readingDay.id) === dayOfYear);
 };

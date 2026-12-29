@@ -1,5 +1,5 @@
 import { useColorScheme as useRNColorScheme } from "react-native";
-import { useAppearanceStore } from "@/src/features/settings/appearance-store";
+import { useAppearanceStore } from "@/src/features/appearance/appearance-store";
 
 export function useColorScheme() {
   const systemColorScheme = useRNColorScheme();

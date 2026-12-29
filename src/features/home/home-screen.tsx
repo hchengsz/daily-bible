@@ -21,8 +21,7 @@ import {
   type Day,
   type BibleVersion,
 } from "../reading/reading-plan-utils";
-import { useAppearanceStore } from "../settings/appearance-store";
-import { SettingsMenu } from "../settings/settings-menu";
+import { useAppearanceStore } from "../appearance/appearance-store";
 import { useReadingKeepAwake } from "../reading/use-reading-keep-awake";
 import { useVocabularyNotebookStore } from "../vocabulary/vocabulary-notebook-store";
 
@@ -319,7 +318,6 @@ export default function HomeScreen() {
         width: "100%",
       }}
     >
-      <View style={{ alignItems: "flex-end" }}><SettingsMenu dark={darkModeEnabled} /></View>
       <View style={{ gap: 8 }}>
         <Text
           style={{

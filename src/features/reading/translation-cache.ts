@@ -44,7 +44,7 @@ async function read(scope: string, source: string) {
   if (!entry) {
     let raw: string | null;
     try { raw = await progressStorage.getItem(key); }
-    catch { throw new Error("Could not read saved translations. Please retry to avoid using AI quota again."); }
+    catch { throw new Error("Could not read saved translations. Please retry to avoid using Google Translate quota again."); }
     try { entry = raw ? JSON.parse(raw) : undefined; } catch { entry = undefined; }
   }
   if (!entry || entry.scope !== scope || entry.source !== source || typeof entry.text !== "string" || !entry.text.trim()) return undefined;

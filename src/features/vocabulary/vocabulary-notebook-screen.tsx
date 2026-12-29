@@ -7,7 +7,7 @@ import {
   useTaskCompletion,
 } from "../progress/daily-progress-store";
 import { getDateKey } from "../reading/reading-plan-utils";
-import { useAppearanceStore } from "../settings/appearance-store";
+import { useAppearanceStore } from "../appearance/appearance-store";
 import {
   REQUIRED_CORRECT_STREAK,
   useVocabularyNotebookStore,
@@ -502,7 +502,7 @@ export default function VocabularyNotebookScreen() {
             fontWeight: "700",
           }}
         >
-          AI Vocabulary
+          Vocabulary
         </Text>
         <Text style={{ color: colors.text, fontSize: 30, fontWeight: "800" }}>
           Vocabulary

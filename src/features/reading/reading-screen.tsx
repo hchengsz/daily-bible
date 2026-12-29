@@ -20,8 +20,8 @@ import {
   useDailyProgressStore,
   useTaskCompletion,
 } from "../progress/daily-progress-store";
-import { useAppearanceStore } from "../settings/appearance-store";
-import { getApiKeyHeaders, useApiKeyStore } from "../settings/api-key-store";
+import { useAppearanceStore } from "../appearance/appearance-store";
+import { ProgressCalendar } from "../progress/progress-calendar";
 import { translateWithLocalCache, useTranslationCacheStatus } from "./translation-cache";
 import { useBibleVersionStore } from "./bible-version-store";
 import {
@@ -31,7 +31,6 @@ import {
 import {
   addDays,
   getDateKey,
-  getDayOfYear,
   getParagraphReferenceLabel,
   getParagraphScripture,
   getParagraphs,
@@ -91,20 +90,20 @@ const WORD_PRONUNCIATION_HINT =
 const SENTENCE_TRANSLATION_HINT =
   "Press and hold any sentence for a Chinese translation.";
 const VOCABULARY_PATH = "/api/vocabulary";
-const AI_TRANSLATE_PATH = "/api/ai-translate";
+const GOOGLE_TRANSLATE_PATH = "/api/google-translate";
 const HEADER_EXPANDED_HEIGHT = 112;
 const HEADER_COMPACT_HEIGHT = 80;
 const HEADER_COLLAPSE_DISTANCE = 72;
 const API_ORIGIN = (process.env.EXPO_PUBLIC_TRANSLATE_API_ORIGIN ?? process.env.EXPO_PUBLIC_API_ORIGIN ?? "").replace(/\/$/, "");
-const AI_TRANSLATE_ENDPOINT = API_ORIGIN
-  ? `${API_ORIGIN}${AI_TRANSLATE_PATH}`
-  : AI_TRANSLATE_PATH;
+const GOOGLE_TRANSLATE_ENDPOINT = API_ORIGIN
+  ? `${API_ORIGIN}${GOOGLE_TRANSLATE_PATH}`
+  : GOOGLE_TRANSLATE_PATH;
 const VOCABULARY_ENDPOINT = API_ORIGIN
   ? `${API_ORIGIN}${VOCABULARY_PATH}`
   : VOCABULARY_PATH;
 const HEADER_MONTH_FORMATTER = new Intl.DateTimeFormat("en-US", {
   day: "2-digit",
-  month: "long",
+  month: "short",
 });
 const PLAYER_BLUR_METHOD = Platform.select({
   android: "dimezisBlurView" as const,
@@ -439,7 +438,7 @@ const parseTranslationResponse = async (
     if (response.status === 404) {
       return {
         error:
-          "AI translation route was not found. Restart the Expo dev server and try again.",
+          "Google Translate route was not found. Restart the Expo dev server and try again.",
       };
     }
 
@@ -454,10 +453,9 @@ const translateChunks = async (
   signal?: AbortSignal,
 ): Promise<TranslationMap> => {
   return translateWithLocalCache("scripture-zh-CN-catholic-v1", chunks, async (missing) => {
-  const keyHeaders = await getApiKeyHeaders();
-  const response = await fetch(AI_TRANSLATE_ENDPOINT, {
+  const response = await fetch(GOOGLE_TRANSLATE_ENDPOINT, {
     method: "POST",
-    headers: { "Content-Type": "application/json", ...keyHeaders },
+    headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
       chunks: missing,
     }),
@@ -481,10 +479,9 @@ const translateChunks = async (
 const analyzeVocabulary = async (
   chunks: TranslationChunk[],
 ): Promise<VocabularyMap> => {
-  const keyHeaders = await getApiKeyHeaders();
   const response = await fetch(VOCABULARY_ENDPOINT, {
     method: "POST",
-    headers: { "Content-Type": "application/json", ...keyHeaders },
+    headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ chunks }),
   });
   const data = await parseTranslationResponse(response);
@@ -599,7 +596,6 @@ const getCenteredIconStyle = (size: number) => ({
 });
 
 export default function ReadingScreen() {
-  const apiKeyRevision = useApiKeyStore(state => state.revision);
   const bibleVersion = useBibleVersionStore((state) => state.version);
   const setBibleVersion = useBibleVersionStore((state) => state.setVersion);
   const isCuv = bibleVersion === "cuv";
@@ -612,10 +608,6 @@ export default function ReadingScreen() {
   const selectedDateKey = getDateKey(selectedDate);
   const selectedDay = useMemo(
     () => getReadingDayForDate(selectedDate),
-    [selectedDate],
-  );
-  const selectedDayOfYear = useMemo(
-    () => getDayOfYear(selectedDate),
     [selectedDate],
   );
   const isSelectedToday = getDateKey(selectedDate) === getDateKey(currentDate);
@@ -731,7 +723,7 @@ export default function ReadingScreen() {
     lastWordPressRef.current = null;
     scrollViewRef.current?.scrollTo({ y: 0, animated: false });
     scrollY.set(0);
-  }, [scrollY, selectedDayOfYear, bibleVersion, stopSpeechPlayback, apiKeyRevision]);
+  }, [scrollY, selectedDateKey, bibleVersion, stopSpeechPlayback]);
 
   const pronounceWord = useCallback((word: string) => {
     const runId = playbackRunRef.current + 1;
@@ -1144,18 +1136,16 @@ export default function ReadingScreen() {
 
     try {
       const analyzedVocabulary = await analyzeVocabulary(vocabularyChunks);
-      if (apiKeyRevision !== useApiKeyStore.getState().revision) return;
 
       setVocabulary(analyzedVocabulary);
       setIsVocabularyVisible(true);
       setIsVocabularyNotebookPanelVisible(true);
     } catch (error) {
-      if (apiKeyRevision !== useApiKeyStore.getState().revision) return;
       setVocabularyError(
         error instanceof Error ? error.message : "Vocabulary analysis failed.",
       );
     } finally {
-      if (apiKeyRevision === useApiKeyStore.getState().revision) setIsAnalyzingVocabulary(false);
+      setIsAnalyzingVocabulary(false);
     }
   };
 
@@ -1294,26 +1284,7 @@ export default function ReadingScreen() {
               />
             </Pressable>
 
-            <View
-              style={{
-                minWidth: 108,
-                backgroundColor: colors.chip,
-                justifyContent: "center",
-                alignItems: "center",
-                marginHorizontal: 2,
-                height: 31,
-              }}
-            >
-              <Text
-                style={{
-                  color: colors.text,
-                  fontSize: 15,
-                  fontWeight: "500",
-                }}
-              >
-                {dateString}
-              </Text>
-            </View>
+            <ProgressCalendar date={selectedDate} dark={darkModeEnabled} task="reading" onSelect={setSelectedDate} />
 
             <Pressable
               accessibilityLabel="View next reading"
@@ -1345,7 +1316,7 @@ export default function ReadingScreen() {
             <Pressable
               accessibilityRole="button"
               disabled={isTranslating}
-              accessibilityLabel="AI translation / original"
+              accessibilityLabel="Google Translate / original"
               onPress={handleTranslate}
               style={getHeaderToolStyle(isTranslating)}
             >
@@ -1866,7 +1837,7 @@ export default function ReadingScreen() {
                     fontWeight: "700",
                   }}
                 >
-                  AI Difficult Words
+                  Difficult Words
                 </Text>
                 <Text
                   style={{
